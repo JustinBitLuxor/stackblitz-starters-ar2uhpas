@@ -1,0 +1,932 @@
+[
+  {
+    "name": "Le Pharaoh",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/LePharaoh_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLE%252BPHARAOH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "SixSixSix",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/SixSixSix.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSIXSIXSIX%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Duel at Dawn",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/DuelatDawn_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDUEL%252BAT%252BDAWN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Pray for Three",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/PrayforThreeHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DPRAY%252BFOR%252BTHREE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Ze Zeus",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/ZeZeusHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DZE%252BZEUS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Immortal Desire",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Immortal-desire.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DIMMORTAL%252BDESIRE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Feel the Beat",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Feel+the+Beat.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFEEL%252BTHE%252BBEAT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Dork Unit",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Dork%20Unit.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDORK%252BUNIT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "RIP City",
+    "cover": "https://heathmont.imgix.net/8io%20new%20thumbs/ripcity-hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DRIP%252BCITY%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "2 Wild 2 Die",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/2%20Wild%202%20Die.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253D2%252BWILD%252B2%252BDIE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Chaos Crew",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/ChaosCrewHacksawGaming.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCHAOS%252BCREW%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Wanted Dead or a Wild ",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/WantedDeadOrAWildHacksawGaming.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DWANTED%252BDEAD%252BOR%252BA%252BWILD%252B%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D28%2526txt-lead%253D-14%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "ITERO",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Iter.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DITERO%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Hand of Anubis",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/HandofAnubis_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DHAND%252BOF%252BANUBIS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Beam Boys",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/BeamBoys.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBEAM%252BBOYS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Klowns",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/KlownsHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DKLOWNS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Rotten",
+    "cover": "https://heathmont.imgix.net/8io%20new%20thumbs/rotten-hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DROTTEN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Mafia Clash",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/MafiaClash.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMAFIA%252BCLASH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Chaos Crew II",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/ChaosCrewII.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCHAOS%252BCREW%252BII%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Hounds of Hell",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/HoundsofHellHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DHOUNDS%252BOF%252BHELL%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Merlin's Alchemy",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/MerlinsAlchemy.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMERLIN%252527S%252BALCHEMY%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Commander Of Tridents",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/CommanderofTridents.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCOMMANDER%252BOF%252BTRIDENTS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D28%2526txt-lead%253D-14%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "PIGGY CLUSTER HUNT",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_piggyclusterhunt.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DPIGGY%252BCLUSTER%252BHUNT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Double Rainbow",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Double-Rainbow.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDOUBLE%252BRAINBOW%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Densho",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Densho.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDENSHO%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Wild Dojo Strike",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Wild+Dojo+Strike.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DWILD%252BDOJO%252BSTRIKE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Donut Division ",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/DonutDivisionHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDONUT%252BDIVISION%252B%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Fire My Laser",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/FireMyLaserHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFIRE%252BMY%252BLASER%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Dawn of Kings",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/DawnofKings_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDAWN%252BOF%252BKINGS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Le Bandit",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/LeBandit_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLE%252BBANDIT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Slayers Inc",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/SlayersInc.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSLAYERS%252BINC%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Le Viking",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/LeVikingHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLE%252BVIKING%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Stack'EM",
+    "cover": "https://heathmont.imgix.net/8io%20new%20thumbs/stackem-hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSTACK%252527EM%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Divine Drop",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/DivineDrop_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDIVINE%252BDROP%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Fist of Destruction",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/FistofDestruction.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFIST%252BOF%252BDESTRUCTION%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 1
+  },
+  {
+    "name": "Rusty and Curly",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Rusty%26Curly_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DRUSTY%252BAND%252BCURLY%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Hi-Lo",
+    "cover": "https://heathmont.imgix.net/newthumbnails/Hi-Lo.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DHI-LO%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Plinko Dare2Win",
+    "cover": "https://heathmont.imgix.net/newthumbnails/PlinkoDare2Win.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DPLINKO%252BDARE2WIN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Rise of Ymir",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/RiseofYmir_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DRISE%252BOF%252BYMIR%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Amazing Miceketeers",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/AmazingMiceketeers_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DAMAZING%252BMICEKETEERS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Valhalla: Wild Winter",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Valhalla-WildWinterHacksawRGS.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DVALHALLA%25253A%252BWILD%252BWINTER%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D28%2526txt-lead%253D-14%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "FRKN Bananas",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/FRKNBananasHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFRKN%252BBANANAS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Rad Maxx",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/RadMaxxHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DRAD%252BMAXX%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Le King",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/LeKingHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLE%252BKING%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Culinary Clash",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/CulinaryClashHacksawRGS(Bullshark).png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCULINARY%252BCLASH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Invictus",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/InvictusHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DINVICTUS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Charm of the Dragon",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/CharmoftheDragonHacksawRGS(Bullshark).jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCHARM%252BOF%252BTHE%252BDRAGON%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Jawsome Pirates",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/JawsomePiratesHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DJAWSOME%252BPIRATES%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Reign of Rome",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/ReignofRomeHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DREIGN%252BOF%252BROME%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Strength of Hercules",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/StrengthofHerculesHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSTRENGTH%252BOF%252BHERCULES%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Fury and Fortune",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_furyandfortune.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFURY%252BAND%252BFORTUNE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Ultimate Slot of America",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/UltimateSlotofAmericaHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DULTIMATE%252BSLOT%252BOF%252BAMERICA%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D28%2526txt-lead%253D-14%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Phoenix DuelReels",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/PhoenixDuelReelsHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DPHOENIX%252BDUELREELS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Marlin Masters",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/MarlinMastersHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMARLIN%252BMASTERS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Life and Death",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/LifeandDeath%E2%84%A2Hacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLIFE%252BAND%252BDEATH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Ancient Paws",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_ancientpaws.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DANCIENT%252BPAWS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Astro Rumble",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/AstroRumbleHacksawRGS(Bullshark).jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DASTRO%252BRUMBLE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Merlin's Mania",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Merlin%E2%80%99sManiaHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMERLIN%252527S%252BMANIA%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Danny Dollar",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/DannyDollarHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDANNY%252BDOLLAR%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Eye of Medusa",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/EyeofMedusaHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DEYE%252BOF%252BMEDUSA%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Dorks of the Deep",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/DorksoftheDeepHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDORKS%252BOF%252BTHE%252BDEEP%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Hoot Shot The Sheriff",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/HootShotTheSheriffHacksawRGS.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DHOOT%252BSHOT%252BTHE%252BSHERIFF%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D28%2526txt-lead%253D-14%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Old Gun",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/OldGunHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DOLD%252BGUN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Get the CHEESE",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/GettheCHEESEHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DGET%252BTHE%252BCHEESE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Pickle Bandits",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Picle%20Bandits.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DPICKLE%252BBANDITS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Blaze Buddies",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/BlazeBuddiesHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBLAZE%252BBUDDIES%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Crystal Robot",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/CrystalRobotHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCRYSTAL%252BROBOT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Sticky Candyland",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/StickyCandylandHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSTICKY%252BCANDYLAND%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Wishbringer",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/WishbringerHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DWISHBRINGER%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Booze Bash",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/BoozeBashHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBOOZE%252BBASH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 2
+  },
+  {
+    "name": "Empress of The Shadows",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Empress+of+the+Shadows.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DEMPRESS%252BOF%252BTHE%252BSHADOWS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D28%2526txt-lead%253D-14%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "The Library",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/TheLibraryHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTHE%252BLIBRARY%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Home of Thor",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/HomeofThorHacksawRGS(Backseat).png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DHOME%252BOF%252BTHOR%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Keep'Em",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/KeepEmHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DKEEP%252527EM%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Cursed Crypt",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/CursedCrypt.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCURSED%252BCRYPT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Octo Attack",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/OctoAttackHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DOCTO%252BATTACK%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Coop Clash",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/CoopClashHacksawRGS(Bullshark).jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCOOP%252BCLASH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Age of Seth",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_ageofseth.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DAGE%252BOF%252BSETH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Fred’s Food Truck",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Fred%E2%80%99sFoodTruckHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFRED%2525E2%252580%252599S%252BFOOD%252BTRUCK%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Wings of Horus",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/WingsofHorus_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DWINGS%252BOF%252BHORUS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Pirate Bonanza",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/PirateBonanza!.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DPIRATE%252BBONANZA%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Shaolin Master",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/ShaolinMasterHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSHAOLIN%252BMASTER%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Chocolate Rocket",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/ChocolateRocketHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCHOCOLATE%252BROCKET%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Fighter Pit",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/FighterPitHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFIGHTER%252BPIT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Monkey Frenzy",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/MonkeyFrenzyHacksawRGS.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMONKEY%252BFRENZY%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Junkyard Kings",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/JunkyardKings.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DJUNKYARD%252BKINGS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Evil Eyes",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/EvilEyes.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DEVIL%252BEYES%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Snow Slingers",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/SnowSlingersHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSNOW%252BSLINGERS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Orb of Destiny",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/OrbofDestinyHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DORB%252BOF%252BDESTINY%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Shadow Strike",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/ShadowStrike_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSHADOW%252BSTRIKE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Infernus",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/InfernusHacksawRGS(BackSeat).jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DINFERNUS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Cash Crew",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/CashCrewHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCASH%252BCREW%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Space Zoo",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/SpaceZoo.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSPACE%252BZOO%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Pyrofox",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/PyrofoxHacksawRGS(Backseat).jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DPYROFOX%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "The Luxe",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/TheLuxeHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTHE%252BLUXE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Eternal Nile",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/EternalNileHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DETERNAL%252BNILE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Holy Heist",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/HolyHeist_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DHOLY%252BHEIST%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Street Knockout",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/StreetKnockoutHacksawRGS(NowNow).jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSTREET%252BKNOCKOUT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Donny Dough",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/DonnyDoughHacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDONNY%252BDOUGH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Twisted Lab",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/TwistedLab.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTWISTED%252BLAB%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Shadow Treasure",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/ShadowTreasureHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSHADOW%252BTREASURE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Clover Club",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/CloverClubHacksawRGS(Bullshark).png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCLOVER%252BCLUB%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Xmas Drop",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Xmas+Drop.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DXMAS%252BDROP%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Spinman",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/SpinmanHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSPINMAN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "BARREL BONANZA",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Barrel+Bonanza_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBARREL%252BBONANZA%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 3
+  },
+  {
+    "name": "Clumsy Cowboys",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Clumsy+CowboysHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCLUMSY%252BCOWBOYS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Dark Summoning",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/DarkSummoning_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDARK%252BSUMMONING%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Desert Temple",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Desert+Temple.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDESERT%252BTEMPLE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Cloud Princess",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/CloudPrincessHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCLOUD%252BPRINCESS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "8-Bit Quest",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/8-BitQuestHacksawRGS.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253D8-BIT%252BQUEST%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Dice",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Dice+Dare2Win+Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDICE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Speed Crash",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/SpeedCrashHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSPEED%252BCRASH%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Super Twins",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/SuperTwinsHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSUPER%252BTWINS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Club Cabana",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/ClubCabanaHacksawRGS(Kitsune).png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCLUB%252BCABANA%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Miami Multiplier",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/MiamiMultiplier_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMIAMI%252BMULTIPLIER%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Cubes",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Cubes_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCUBES%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "The Respinners",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/TheRespinners_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTHE%252BRESPINNERS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Cubes 2",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Cubes2_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCUBES%252B2%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Toshi Video Club",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Toshi-video-club.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTOSHI%252BVIDEO%252BCLUB%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Rocket Reels™",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/RocketReels_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DROCKET%252BREELS%2525E2%252584%2525A2%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "The Bowery Boys",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/TheBoweryBoys_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTHE%252BBOWERY%252BBOYS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Gladiator Legends",
+    "cover": "https://heathmont.imgix.net/8io%20new%20thumbs/GladiatorLegends-Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DGLADIATOR%252BLEGENDS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Warrior Ways",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/WarriorWays_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DWARRIOR%252BWAYS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Born Wild",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/BornWild_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBORN%252BWILD%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Beast Below",
+    "cover": "https://heathmont.imgix.net/8io%20new%20thumbs/beastbelow-hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBEAST%252BBELOW%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Tai the Toad",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Tai+the+Toad.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTAI%252BTHE%252BTOAD%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Stickem",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Stick'em_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSTICKEM%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "OmNom",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Omnom_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DOMNOM%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Cash Compass",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/CashCompass_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCASH%252BCOMPASS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Let it Snow",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/LetitSnow_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLET%252BIT%252BSNOW%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Mystery Motel",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/MysteryMotel_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMYSTERY%252BMOTEL%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Forest Fortune",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/ForestFortune_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFOREST%252BFORTUNE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Aztec Twist",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/AztecTwist_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DAZTEC%252BTWIST%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Frutz",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Frutz_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFRUTZ%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Hop'N'Pop",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Hop'nPop_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DHOP%252527N%252527POP%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Xpander",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/xPander_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DXPANDER%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Cash Quest",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_cashquest.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCASH%252BQUEST%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Tasty Treats",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Tasty-treats.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTASTY%252BTREATS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "King Carrot",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/KingCarrot_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DKING%252BCARROT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Joker Bombs",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Joker-bombs.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DJOKER%252BBOMBS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 4
+  },
+  {
+    "name": "Harvest Wilds",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/HarvestWilds_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DHARVEST%252BWILDS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Mines Dare2Win",
+    "cover": "https://heathmont.imgix.net/newthumbnails/MinesDare2Win.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMINES%252BDARE2WIN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Coins Dare2Win",
+    "cover": "https://heathmont.imgix.net/newthumbnails/CoinsDare2Win.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCOINS%252BDARE2WIN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Boxes Dare2Win",
+    "cover": "https://heathmont.imgix.net/newthumbnails/BoxesDare2Win.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBOXES%252BDARE2WIN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Buffalo Stack'n'Sync",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/BuffaloStack'n'Sync_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBUFFALO%252BSTACK%252527N%252527SYNC%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Outlaws Inc.",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_outlawsinc.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DOUTLAWS%252BINC.%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Fruit Duel",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Fruit-duel.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFRUIT%252BDUEL%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Time Spinners",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/TimeSpinners_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTIME%252BSPINNERS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Undead Fortune",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_undeadfortune.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DUNDEAD%252BFORTUNE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Alpha Eagle",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/AlphaEagle_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DALPHA%252BEAGLE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Pug Life",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/PugLife_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DPUG%252BLIFE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Book of Time",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Book-of-time.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBOOK%252BOF%252BTIME%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Break Bones",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/BreakBones_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBREAK%252BBONES%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Gronk’s Gems",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/RocketReels_Hacksaw-1.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DGRONK%2525E2%252580%252599S%252BGEMS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Frank’s Farm",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Break-bones-2.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFRANK%2525E2%252580%252599S%252BFARM%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Bloodthirst",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Break-bones.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBLOODTHIRST%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Keep'em Cool",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_keepemcool.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DKEEP%252527EM%252BCOOL%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Magic Piggy",
+    "cover": "https://heathmont.imgix.net/8io%20new%20thumbs/magicpiggy-hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMAGIC%252BPIGGY%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Stormforged",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Stormforged_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSTORMFORGED%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Cursed Seas",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/CursedSeas_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCURSED%252BSEAS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Fear of the Dark",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/FearoftheDark_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFEAR%252BOF%252BTHE%252BDARK%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Temple of Torment",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/TempleofTorment_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTEMPLE%252BOF%252BTORMENT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Mayan Stackways",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/MayanStackways_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMAYAN%252BSTACKWAYS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Mighty Masks",
+    "cover": "https://heathmont.imgix.net/8io%20new%20thumbs/mightymask-hacsaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DMIGHTY%252BMASKS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Lines",
+    "cover": "https://heathmont.imgix.net/newthumbnails/Lines.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLINES%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Vending Machine",
+    "cover": "https://heathmont.imgix.net/8io%20new%20thumbs/vendingmachine-hacsaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DVENDING%252BMACHINE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Drop'EM",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Drop'Em.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDROP%252527EM%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Ronin Stackways",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Ronin-stackways.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DRONIN%252BSTACKWAYS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "WHEEL",
+    "cover": "https://heathmont.imgix.net/newthumbnails/Wheel.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DWHEEL%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "BLOCKS",
+    "cover": "https://heathmont.imgix.net/newthumbnails/Blocks.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBLOCKS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Benny the Beer",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Break-bones-1.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBENNY%252BTHE%252BBEER%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Colors",
+    "cover": "https://heathmont.imgix.net/newthumbnails/Colors.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCOLORS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Eye of the Panda",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Eye-of-the-panda.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DEYE%252BOF%252BTHE%252BPANDA%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Twenty-One",
+    "cover": "https://heathmont.imgix.net/newthumbnails/Twenty-One.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTWENTY-ONE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Lord Venom",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/LordVenom.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLORD%252BVENOM%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 5
+  },
+  {
+    "name": "Sleepy Grandpa",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/SleepyGrandpa.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DSLEEPY%252BGRANDPA%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "FIREBORN",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Fireborn.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DFIREBORN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "Blade Master",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/BladeMaster.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBLADE%252BMASTER%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "The Cursed King",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/TheCursedKing.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DTHE%252BCURSED%252BKING%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "Bouncy Bombs",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/BouncyBombs_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DBOUNCY%252BBOMBS%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "Jelly Slice",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/JellySlice_Hacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DJELLY%252BSLICE%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "Dragon’s Domain",
+    "cover": "https://heathmont.imgix.net/8.io%20new%20thumbs%20vol2/Hacksaw/Dragon%E2%80%99sDomainHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DDRAGON%2525E2%252580%252599S%252BDOMAIN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D40%2526txt-lead%253D-20%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "Limbo",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/Limbo+Hacksaw.png?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLIMBO%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D44%2526txt-lead%253D-22%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "Chicken Man",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/ChikenMan_Hacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DCHICKEN%252BMAN%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D38%2526txt-lead%253D-19%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "Lucky Multifruit",
+    "cover": "https://hub88.imgix.net/hacksawgaming/hsg_luckymultifruit.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DLUCKY%252BMULTIFRUIT%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D32%2526txt-lead%253D-16%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  },
+  {
+    "name": "Gladius: Death Or Glory",
+    "cover": "https://heathmont.imgix.net/8.io+new+thumbs+vol2/Hacksaw/DeathorGloryHacksaw.jpg?w=220&h=280&fit=crop&crop=faces&dpr=1.5&mark=https%3A%2F%2Fheathmont.imgix.net%2Fimages%2Fgradient3.png%3Fmark-align%3Dcenter%252Cbottom%26mark-scale%3D100%26mark-pad%3D40%26mark%3Dhttps%253A%252F%252Fassets.imgix.net%252F%257Etext%253Ftxt%253DGLADIUS%25253A%252BDEATH%252BOR%252BGLORY%2526txt-align%253Dleft%2526txt-font%253DAvenirNextCondensed-Bold%2526txt-color%253Dwhite%2526txt-size%253D28%2526txt-lead%253D-14%2526txt-pad%253D0%2526dpr%253D3%26dpr%3D3&mark-pad=0&mark-scale=100&auto=compress%2Cformat&q=100",
+    "page": 6
+  }
+]
