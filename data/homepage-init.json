@@ -1,0 +1,26 @@
+{
+    "games": [
+      {
+        "id": 1,
+        "title": "Super Ace",
+        "providerName": "JILI",
+        "image": "/images/games/jili-games/super-ace-super-ace.png",
+        "category": "popular"
+      },
+      {
+        "id": 2,
+        "title": "Crazy Time",
+        "providerName": "Evolution",
+        "image": "/images/games/evo-games/crazy-time.png",
+        "category": "live-casino"
+      },
+      {
+        "id": 3,
+        "title": "Glamour Crocodile Christmas",
+        "providerName": "Onlyplay",
+        "image": "/images/games/onlyplay/glamour-crocodile-christmas-glamour-crocodile-christmas.jpg",
+        "category": "slots"
+      }
+    ]
+  }
+  

@@ -1,0 +1,205 @@
+{
+  "vip_system": {
+    "total_tiers": 7,
+    "max_level": 50,
+    "tiers": [
+      {
+        "tier_name": "Bronze",
+        "tier_levels": [1, 5],
+        "color": "from-amber-600 to-amber-700",
+        "icon": "🥉",
+        "base_benefits": {
+          "cashback_rate": 0.3,
+          "deposit_back": 0.1,
+          "level_up_reward": 0.12,
+          "gift_package": "新手礼包",
+          "edit_nickname": false,
+          "reply_community": false,
+          "live_room_chat": false,
+          "share_red_package": false,
+          "exclusive_achievement": false
+        },
+        "philippine_specific_benefits": [
+          "Free SMS notifications",
+          "Local bank transfer support",
+          "Tagalog customer support"
+        ],
+        "achievement": "Bronze",
+        "description": "Beginner tier - Start your VIP journey"
+      },
+      {
+        "tier_name": "Silver",
+        "tier_levels": [6, 15],
+        "color": "from-gray-400 to-gray-500",
+        "icon": "🥈",
+        "base_benefits": {
+          "cashback_rate": 0.6,
+          "deposit_back": 0.3,
+          "level_up_reward": 0.37,
+          "gift_package": "成长礼包",
+          "edit_nickname": true,
+          "reply_community": false,
+          "live_room_chat": false,
+          "share_red_package": false,
+          "exclusive_achievement": false
+        },
+        "philippine_specific_benefits": [
+          "Priority withdrawal processing",
+          "Extended customer support hours",
+          "Birthday bonus (₱100)"
+        ],
+        "achievement": "Silver",
+        "description": "Growing player - Enhanced benefits"
+      },
+      {
+        "tier_name": "Gold",
+        "tier_levels": [16, 25],
+        "color": "from-yellow-500 to-yellow-600",
+        "icon": "🥇",
+        "base_benefits": {
+          "cashback_rate": 1.2,
+          "deposit_back": 0.6,
+          "level_up_reward": 0.72,
+          "gift_package": "进阶礼包",
+          "edit_nickname": true,
+          "reply_community": true,
+          "live_room_chat": true,
+          "share_red_package": true,
+          "exclusive_achievement": false
+        },
+        "philippine_specific_benefits": [
+          "VIP customer support line",
+          "Monthly reload bonus (₱500)",
+          "Free game credits (₱200/week)",
+          "Priority tournament access"
+        ],
+        "achievement": "Gold",
+        "description": "Elite player - Premium privileges"
+      },
+      {
+        "tier_name": "Platinum",
+        "tier_levels": [26, 35],
+        "color": "from-blue-400 to-blue-500",
+        "icon": "💎",
+        "base_benefits": {
+          "cashback_rate": 2.0,
+          "deposit_back": 1.0,
+          "level_up_reward": 1.15,
+          "gift_package": "尊享礼包",
+          "edit_nickname": true,
+          "reply_community": true,
+          "live_room_chat": true,
+          "share_red_package": true,
+          "exclusive_achievement": true
+        },
+        "philippine_specific_benefits": [
+          "Personal account manager",
+          "Weekly reload bonus (₱1000)",
+          "Exclusive game access",
+          "VIP events invitation",
+          "Free hotel stays (local casinos)"
+        ],
+        "achievement": "Platinum",
+        "description": "Prestigious player - Exclusive access"
+      },
+      {
+        "tier_name": "Diamond",
+        "tier_levels": [36, 42],
+        "color": "from-purple-500 to-purple-600",
+        "icon": "💎",
+        "base_benefits": {
+          "cashback_rate": 2.5,
+          "deposit_back": 1.5,
+          "level_up_reward": 1.67,
+          "gift_package": "尊享礼包",
+          "edit_nickname": true,
+          "reply_community": true,
+          "live_room_chat": true,
+          "share_red_package": true,
+          "exclusive_achievement": true
+        },
+        "philippine_specific_benefits": [
+          "24/7 dedicated support",
+          "Daily reload bonus (₱2000)",
+          "Exclusive tournaments",
+          "Luxury gifts delivery",
+          "Airport transfer service",
+          "Casino host service"
+        ],
+        "achievement": "Diamond",
+        "description": "Royal player - Ultimate privileges"
+      },
+      {
+        "tier_name": "Royal",
+        "tier_levels": [43, 48],
+        "color": "from-red-500 to-red-600",
+        "icon": "👑",
+        "base_benefits": {
+          "cashback_rate": 3.0,
+          "deposit_back": 1.8,
+          "level_up_reward": 2.26,
+          "gift_package": "王者礼包",
+          "edit_nickname": true,
+          "reply_community": true,
+          "live_room_chat": true,
+          "share_red_package": true,
+          "exclusive_achievement": true
+        },
+        "philippine_specific_benefits": [
+          "Personal VIP manager",
+          "Unlimited reload bonus",
+          "Exclusive game development input",
+          "Luxury travel packages",
+          "Private gaming sessions",
+          "Celebrity meet & greet"
+        ],
+        "achievement": "Royal",
+        "description": "Royal player - Legendary status"
+      },
+      {
+        "tier_name": "King",
+        "tier_levels": [49, 50],
+        "color": "from-indigo-500 to-indigo-600",
+        "icon": "👑",
+        "base_benefits": {
+          "cashback_rate": 3.5,
+          "deposit_back": 2.0,
+          "level_up_reward": 2.92,
+          "gift_package": "王者礼包",
+          "edit_nickname": true,
+          "reply_community": true,
+          "live_room_chat": true,
+          "share_red_package": true,
+          "exclusive_achievement": true
+        },
+        "philippine_specific_benefits": [
+          "All-inclusive VIP experience",
+          "Custom game development",
+          "Private jet service",
+          "Luxury villa stays",
+          "Exclusive investment opportunities",
+          "Platform ownership benefits"
+        ],
+        "achievement": "King",
+        "description": "King player - Ultimate power"
+      }
+    ],
+    "philippine_market_analysis": {
+      "key_insights": [
+        "Filipino players value immediate rewards over long-term benefits",
+        "Local currency (₱) and familiar payment methods are crucial",
+        "Community features and social interaction are highly valued",
+        "Mobile-first approach is essential",
+        "Local cultural events and holidays should be incorporated"
+      ],
+      "recommended_features": [
+        "GCash and PayMaya integration",
+        "Local bank transfer support",
+        "Tagalog language support",
+        "Philippine holidays bonuses",
+        "Local tournament events",
+        "Community chat features"
+      ]
+    }
+  }
+} 
