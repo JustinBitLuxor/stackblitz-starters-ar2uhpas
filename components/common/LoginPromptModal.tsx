@@ -85,7 +85,7 @@ export default function LoginPromptModal({
             className="relative w-full max-w-md mx-auto"
           >
             {/* Modal Card */}
-            <div className="bg-gradient-to-b from-white to-gray-50/80 backdrop-blur-md border border-white/30 shadow-2xl rounded-2xl p-6 relative overflow-hidden">
+            <div className="bg-gradient-to-b from-white to-gray-50/80 backdrop-blur-md border border-white/30 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-2xl rounded-2xl p-6 relative overflow-hidden">
               {/* Close button */}
               <button 
                 onClick={onClose}
@@ -99,7 +99,7 @@ export default function LoginPromptModal({
               
               {/* Game Icon */}
               <div className="flex justify-center mb-4">
-                <div className="w-20 h-20 rounded-xl overflow-hidden drop-shadow-[0_0_8px_rgba(255,255,255,0.4)] ring-2 ring-white/20">
+                <div className="w-20 h-20 rounded-xl overflow-hidden drop-shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-[0_0_8px_rgba(255,255,255,0.4)] ring-2 ring-white/20">
                   <img
                     src={game.icon}
                     alt={game.title}
@@ -141,7 +141,7 @@ export default function LoginPromptModal({
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   onClick={onLogin}
-                  className="w-full py-3.5 text-white rounded-full font-bold shadow-lg hover:brightness-105 active:scale-[0.98] transition-all duration-200 ease-out flex items-center justify-center gap-2 text-base"
+                  className="w-full py-3.5 text-white rounded-full font-bold shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] hover:brightness-105 active:scale-[0.98] transition-all duration-200 ease-out flex items-center justify-center gap-2 text-base"
                   style={getThemeGradientStyle(theme)}
                 >
                   <span>▶</span>

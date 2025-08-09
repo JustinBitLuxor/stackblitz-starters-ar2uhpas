@@ -212,7 +212,7 @@ export default function GameList({ className = '' }: { className?: string }) {
           <div className="text-center text-sm text-gray-600 mb-2">
             {displayedGames.length} / {fullList.length}
           </div>
-          <div className="w-full bg-gray-200 h-1 rounded-full overflow-hidden mb-4">
+          <div className="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden mb-4">
             <div
               className="bg-gradient-to-r from-orange-400 to-orange-500 h-full transition-all duration-300"
               style={{ width: `${progress}%` }}

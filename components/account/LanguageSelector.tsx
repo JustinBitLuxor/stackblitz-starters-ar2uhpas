@@ -27,10 +27,10 @@ export function LanguageSelector({ isOpen, onClose, onLanguageChange, currentLan
       />
       
       {/* 底部弹窗 */}
-      <div className="relative w-full bg-white dark:bg-gray-900 rounded-t-3xl shadow-2xl animate-slideUp">
+      <div className="relative w-full bg-white dark:bg-gray-900 rounded-t-3xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-2xl animate-slideUp">
         {/* 顶部拖拽指示器 */}
         <div className="flex justify-center pt-4 pb-2">
-          <div className="w-12 h-1 bg-gray-300 dark:bg-gray-600 rounded-full" />
+          <div className="w-12 h-2.5 bg-gray-300 dark:bg-gray-600 rounded-full" />
         </div>
         
         {/* 标题栏 */}

@@ -35,7 +35,7 @@ export default function MissionCarousel() {
             </div>
 
             {/* 进度条 */}
-            <div className="h-1.5 w-full bg-purple-900 rounded-full mt-3 overflow-hidden">
+            <div className="h-2.5 w-full bg-purple-900 rounded-full mt-3 overflow-hidden">
               <div
                 className="h-full bg-gradient-to-r from-purple-500 to-fuchsia-500"
                 style={{ width: `${task.progress * 100}%` }}

@@ -112,7 +112,7 @@ const RecentBigWins: React.FC<RecentBigWinsProps> = ({ wins }) => {
           {/* 金币图标 + 金额（带光晕效果） */}
           <div className="flex items-center gap-1 flex-shrink-0">
             <span className="text-yellow-300 text-xs">₱</span>
-            <span className={`text-yellow-300 text-xs font-bold transition-opacity duration-150 ${isTransitioning ? 'opacity-0' : 'opacity-100'} drop-shadow-[0_0_8px_rgba(255,255,0,0.6)]`}>
+            <span className={`text-yellow-300 text-xs font-bold transition-opacity duration-150 ${isTransitioning ? 'opacity-0' : 'opacity-100'} drop-shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-[0_0_8px_rgba(255,255,0,0.6)]`}>
               {currentWin.amount}
             </span>
           </div>
@@ -120,7 +120,7 @@ const RecentBigWins: React.FC<RecentBigWinsProps> = ({ wins }) => {
         
         {/* 右侧固定奖杯 */}
         <div className="flex items-center gap-1 flex-shrink-0 relative z-10">
-          <Trophy size={16} className="text-blue-300 drop-shadow-sm" />
+          <Trophy size={16} className="text-blue-300 drop-shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm" />
           <ChevronRight size={16} className="text-white/60" />
         </div>
       </div>

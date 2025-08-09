@@ -42,7 +42,7 @@ const RecentlyPlaySection: React.FC<RecentlyPlaySectionProps> = ({ className = '
   return (
     <section className={`mb-4 ${className}`}>
       {/* Recently Play单行卡片组 */}
-      <div className={`mx-4 mb-4 p-4 rounded-2xl shadow-lg transition-colors duration-200 ${colorMode === 'dark' ? 'bg-gray-800' : 'bg-gray-100'}`}>
+      <div className={`mx-4 mb-4 p-4 rounded-2xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] transition-colors duration-200 ${colorMode === 'dark' ? 'bg-gray-800' : 'bg-gray-100'}`}>
         <div className="flex items-center justify-between mb-3">
           <h3 className={`text-sm font-semibold transition-colors duration-200 ${colorMode === 'dark' ? 'text-white' : 'text-gray-900'}`}>
             Recently Play

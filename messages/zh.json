@@ -1,0 +1,105 @@
+{
+  "menu": {
+    "home": "首页",
+    "casino": "娱乐场",
+    "sports": "体育",
+    "promotions": "优惠活动",
+    "vip": "VIP",
+    "downloadApp": "下载应用",
+    "changeLanguage": "更改语言",
+    "support": "客服聊天",
+    "loyalty": "了解忠诚度福利"
+  },
+  "nav": {
+    "home": "首页",
+    "rewards": "奖励",
+    "wallet": "钱包",
+    "promotions": "优惠",
+    "profile": "我的"
+  },
+  "footer": {
+    "responsible": "负责任博彩",
+    "copyright": "版权所有。",
+    "licensed": "由PAGCOR许可和监管 | 仅限21岁以上 | 负责任地游戏"
+  },
+  "auth": {
+    "login": "登录",
+    "register": "立即加入"
+  },
+  "misc": {
+    "hey": "你好！",
+    "signUp": "是时候注册了！",
+    "chooseLanguage": "选择语言"
+  },
+  "rewards": {
+    "title": "累计奖励",
+    "totalEarnings": "总收益",
+    "withdraw": "提现",
+    "tabs": {
+      "daily": "每日",
+      "weekly": "每周",
+      "event": "活动"
+    },
+    "claimAll": "一键领取",
+    "cashback": "返水",
+    "cashbackInfo": "返水基于您的VIP等级计算",
+    "today": "今日",
+    "thisWeek": "本周",
+    "referTitle": "邀请有礼",
+    "referDesc": "每邀请一位好友注册并首次充值即可获得₱500！",
+    "inviteNow": "立即邀请",
+    "copyLink": "复制",
+    "yourCode": "您的邀请码",
+    "invited": "已邀请",
+    "earned": "已获得",
+    "noMissions": "暂无可用任务",
+    "eventEnds": "结束于",
+    "retry": "重试",
+    "inProgress": "进行中",
+    "start": "开始",
+    "claim": "领取",
+    "completed": "已完成",
+    "rules": {
+      "title": "奖励规则",
+      "general": {
+        "title": "通用规则",
+        "rule1": "完成每日任务获得奖励",
+        "rule2": "每周任务每周一重置",
+        "rule3": "活动任务有时间限制",
+        "rule4": "奖励必须在7天内领取"
+      },
+      "cashback": {
+        "title": "返水计划",
+        "rule1": "返水基于您的VIP等级计算",
+        "rule2": "需要达到最低投注金额才能获得返水资格",
+        "rule3": "返水每24小时自动发放"
+      },
+      "referral": {
+        "title": "推荐计划",
+        "rule1": "使用您的专属邀请码邀请好友",
+        "rule2": "被邀请好友首次充值时您可获得奖金",
+        "rule3": "邀请人数无限制"
+      },
+      "terms": {
+        "title": "条款与条件",
+        "rule1": "所有奖励均需验证",
+        "rule2": "KING.VIP保留修改奖励计划的权利",
+        "rule3": "滥用奖励系统可能导致账户暂停"
+      }
+    }
+  },
+  "promotions": {
+    "title": "优惠活动"
+  },
+  "wallet": {
+    "title": "钱包"
+  },
+  "profile": {
+    "title": "我的账户"
+  },
+  "common": {
+    "close": "关闭",
+    "copied": "已复制！"
+  }
+}
+

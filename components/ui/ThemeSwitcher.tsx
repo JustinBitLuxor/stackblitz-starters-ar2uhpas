@@ -19,19 +19,19 @@ export default function ThemeSwitcher() {
       {/* 主按钮 - 保持原有样式 */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-2 px-3 py-2 rounded-lg bg-white/80 hover:bg-white border border-gray-200 hover:border-gray-300 transition-all duration-200 shadow-sm"
+        className="flex items-center gap-2 px-3 py-2 rounded-lg bg-white/80 hover:bg-white border border-gray-200 hover:border-gray-300 transition-all duration-200 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm"
       >
         <Palette className="w-4 h-4 text-gray-600" />
         <span className="text-sm font-medium text-gray-700">Theme</span>
         <div 
-          className="w-4 h-4 rounded-full border-2 border-white shadow-sm"
+          className="w-4 h-4 rounded-full border-2 border-white shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm"
           style={{ backgroundColor: themeColors[theme][colorMode].primary }}
         />
       </button>
 
       {/* 下拉菜单 */}
       {isOpen && (
-        <div className="absolute top-full right-0 mt-2 w-64 bg-white rounded-xl shadow-xl border border-gray-200 p-4 z-50">
+        <div className="absolute top-full right-0 mt-2 w-64 bg-white rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-xl border border-gray-200 p-4 z-50">
           {/* 日夜间模式切换 */}
           <div className="mb-4">
             <div className="flex items-center justify-between mb-2">
@@ -92,7 +92,7 @@ export default function ThemeSwitcher() {
             <span className="text-xs text-gray-500 mb-2 block">Preview</span>
             <div className="flex items-center gap-2">
               <div 
-                className="w-8 h-8 rounded-lg shadow-sm"
+                className="w-8 h-8 rounded-lg shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm"
                 style={{ background: `linear-gradient(135deg, ${themeColors[theme][colorMode].primary} 0%, ${themeColors[theme][colorMode].secondary} 100%)` }}
               />
               <div className="flex-1">

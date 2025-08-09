@@ -182,6 +182,15 @@ export const VipProvider = ({ children }: VipProviderProps) => {
       pendingRewards: 0,
       claimedRewards: 0,
     });
+    
+    // 检查是否有保存的榜单页面地址，如果有则返回
+    const redirectUrl = sessionStorage.getItem('redirectAfterLogin');
+    if (redirectUrl && redirectUrl.includes('/leaderboard')) {
+      // 延迟一下确保状态更新完成
+      setTimeout(() => {
+        window.location.href = redirectUrl;
+      }, 100);
+    }
   };
 
   // 刷新用户数据

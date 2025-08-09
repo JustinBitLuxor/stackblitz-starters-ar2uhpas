@@ -47,6 +47,14 @@ const PopularGamesSection: React.FC<PopularGamesSectionProps> = ({
 
   const handleViewAll = () => {
     if (viewAllHref) {
+      // 保存当前页面信息用于返回时恢复滚动位置
+      const currentUrl = window.location.href;
+      const currentScrollPosition = window.scrollY;
+      
+      // 保存返回URL和滚动位置到sessionStorage
+      sessionStorage.setItem('viewAllReturnUrl', currentUrl);
+      sessionStorage.setItem('viewAllScrollPosition', currentScrollPosition.toString());
+      
       router.push(viewAllHref);
     }
   };

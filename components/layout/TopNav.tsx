@@ -19,13 +19,23 @@ export default function TopNav() {
   const tabs = navGroups.find(g => g.key === activeGroup)?.items || [];
 
   return (
-    <div className="w-full bg-white sticky top-0 z-30 shadow-sm border-b border-gray-100">
+    <div className="w-full sticky top-0 z-30 glass">
       <div className="max-w-[390px] mx-auto px-4">
         <div className="flex items-center justify-between h-10">
           {tabs.map(tab => (
             <button
               key={tab.label}
-              onClick={() => router.push(tab.href)}
+              onClick={() => {
+                // 保存当前页面信息用于返回时恢复滚动位置
+                const currentUrl = window.location.href;
+                const currentScrollPosition = window.scrollY;
+                
+                // 保存返回URL和滚动位置到sessionStorage
+                sessionStorage.setItem('topNavReturnUrl', currentUrl);
+                sessionStorage.setItem('topNavScrollPosition', currentScrollPosition.toString());
+                
+                router.push(tab.href);
+              }}
               className={cn(
                 'relative text-sm font-medium px-2 py-1 transition-colors',
                 pathname === tab.href

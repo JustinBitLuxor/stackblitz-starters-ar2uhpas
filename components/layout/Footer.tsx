@@ -1,10 +1,11 @@
 'use client';
 
 import { useState } from 'react';
-import { ChevronRight, X, Globe, ChevronDown } from 'lucide-react';
-import { useTranslation, i18n } from 'next-i18next';
+import { ChevronRight } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 import { useTheme } from '@/theme/ThemeProvider';
-import { UnifiedLanguageSelector, LanguageTrigger } from '@/components/common/UnifiedLanguageSelector';
+import UnifiedLanguageModal from '@/components/common/UnifiedLanguageModal';
+import LanguageTriggerButton from '@/components/common/LanguageTriggerButton';
 
 const paymentRow1 = [
   '/images/footer/payment/gcash.png',
@@ -60,7 +61,7 @@ function Accordion({ data }: { data: typeof accordionData }) {
   return (
     <div className="space-y-3">
       {data.map((item, idx) => (
-        <div key={item.title} className="bg-gray-50 dark:bg-gray-800 rounded-xl shadow-sm hover:shadow-md transition hover:-translate-y-0.5">
+        <div key={item.title} className="bg-gray-50 dark:bg-gray-800 rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm hover:shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] transition hover:-translate-y-0.5">
           <button
             className="w-full flex justify-between items-center px-4 py-3 font-semibold text-gray-800 dark:text-white text-[14px]"
             onClick={() => setOpen(open === idx ? null : idx)}
@@ -85,13 +86,8 @@ function Accordion({ data }: { data: typeof accordionData }) {
 }
 
 export default function Footer() {
-  const { t } = useTranslation('common');
-  const [lang, setLang] = useState<'en' | 'ph'>('en');
-  const [showLanguageSelector, setShowLanguageSelector] = useState(false);
-
-  const handleLanguageChange = (newLang: 'en' | 'ph') => {
-    setLang(newLang);
-  };
+  const t = useTranslations('footer');
+  const [showLanguageModal, setShowLanguageModal] = useState(false);
 
   return (
     <footer className="bg-white text-[11px] text-gray-500 px-0 pt-6 pb-20 border-t border-gray-100 mt-8 dark:bg-gray-900 dark:text-gray-400">
@@ -109,7 +105,7 @@ export default function Footer() {
         </div>
 
         <div className="py-4 border-b border-gray-100 dark:border-gray-700 text-center">
-          <div className="text-xs font-semibold text-gray-700 dark:text-gray-200 mb-2">{t('footer.responsible')}</div>
+          <div className="text-xs font-semibold text-gray-700 dark:text-gray-200 mb-2">{t('responsible')}</div>
           <div className="flex justify-center gap-3">
             {responsibleImages.map(src => (
               <img key={src} src={src} alt="Responsible" className="h-5" />
@@ -120,7 +116,7 @@ export default function Footer() {
         <div className="flex justify-center gap-4 py-4">
           {socialLinks.map(link => (
             <a key={link.label} href={link.href} aria-label={link.label} className="group">
-              <span className="inline-flex items-center justify-center h-9 w-9 rounded-full bg-white dark:bg-gray-800 shadow hover:scale-110 transition-transform">
+              <span className="inline-flex items-center justify-center h-9 w-9 rounded-full bg-white dark:bg-gray-800 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] hover:scale-110 transition-transform">
                 <img src={link.icon} alt={link.label} className="h-5 w-5 object-contain" />
               </span>
             </a>
@@ -128,24 +124,22 @@ export default function Footer() {
         </div>
 
         <div className="relative flex justify-center items-center pt-2">
-          <LanguageTrigger 
-            currentLanguage={lang} 
-            onClick={() => setShowLanguageSelector(true)} 
+          <LanguageTriggerButton 
+            onClick={() => setShowLanguageModal(true)}
+            variant="compact"
           />
         </div>
 
         <div className="text-center text-[10px] text-gray-400 dark:text-gray-500 pt-4 space-y-1 leading-snug">
           <div>King.ph is operated under license by KING VIP Technology Ltd.</div>
-          <div>{t('footer.licensed')}</div>
-          <div className="pt-1">&copy; {new Date().getFullYear()} KING.PH. {t('footer.copyright')}</div>
+          <div>{t('licensed')}</div>
+          <div className="pt-1">&copy; {new Date().getFullYear()} KING.PH. {t('copyright')}</div>
         </div>
       </div>
 
-      <UnifiedLanguageSelector
-        isOpen={showLanguageSelector}
-        onClose={() => setShowLanguageSelector(false)}
-        onLanguageChange={handleLanguageChange}
-        currentLanguage={lang}
+      <UnifiedLanguageModal
+        isOpen={showLanguageModal}
+        onClose={() => setShowLanguageModal(false)}
       />
     </footer>
   );

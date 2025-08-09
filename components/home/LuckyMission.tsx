@@ -34,13 +34,23 @@ export default function LuckyMission() {
 
   return (
     <section className="w-full px-4 mt-5">
-      <div className="bg-[#fefcff] rounded-2xl shadow border border-[#f4e8ff] px-4 py-4">
+      <div className="bg-[#fefcff] rounded-2xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] border border-[#f4e8ff] px-4 py-4">
         <div className="grid grid-cols-3 gap-3 text-center">
           {items.map((item) => (
             <motion.div
               key={item.key}
               whileTap={{ scale: 0.95 }}
-              onClick={() => router.push(item.link)}
+              onClick={() => {
+                // 保存当前页面信息用于返回时恢复滚动位置
+                const currentUrl = window.location.href;
+                const currentScrollPosition = window.scrollY;
+                
+                // 保存返回URL和滚动位置到sessionStorage
+                sessionStorage.setItem('luckyMissionReturnUrl', currentUrl);
+                sessionStorage.setItem('luckyMissionScrollPosition', currentScrollPosition.toString());
+                
+                router.push(item.link);
+              }}
               className="cursor-pointer"
             >
               <div className="relative w-12 h-12 mx-auto mb-2">

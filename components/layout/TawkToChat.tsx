@@ -21,7 +21,7 @@ export default function TawkToChat({
 
     // 防止重复加载
     if (typeof window !== 'undefined' && !(window as any).Tawk_API) {
-      console.log('Loading Tawk.to chat...')
+
       
       const script = document.createElement('script')
       script.async = true
@@ -36,7 +36,7 @@ export default function TawkToChat({
         const interval = setInterval(() => {
           if ((window as any).Tawk_API?.hideWidget) {
             (window as any).Tawk_API.hideWidget()
-            console.log('Tawk.to widget hidden via API')
+
             clearInterval(interval)
           }
         }, 300)

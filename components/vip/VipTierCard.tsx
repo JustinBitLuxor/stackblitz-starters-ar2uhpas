@@ -22,9 +22,9 @@ const VipTierCard: React.FC<VipTierCardProps> = ({
   className
 }) => {
   const { theme } = useThemeStore();
-  const baseClasses = "bg-white rounded-xl p-4 shadow-sm border border-gray-100";
+  const baseClasses = "bg-white rounded-xl p-4 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm border border-gray-100";
   const activeClasses = isActive ? "bg-purple-50 border-purple-200" : "";
-  const clickClasses = onClick ? "cursor-pointer hover:shadow-md transition-all" : "";
+  const clickClasses = onClick ? "cursor-pointer hover:shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] transition-all" : "";
   const allClasses = `${baseClasses} ${activeClasses} ${clickClasses} ${className || ''}`.trim();
 
   return (

@@ -62,7 +62,7 @@ export default function TournamentSection({
             
             {groups.map((games, idx) => (
               <div key={idx} className="flex-shrink-0 w-[88vw] max-w-[390px]">
-                <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-3 shadow-lg border border-gray-200/50">
+                <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-3 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] border border-gray-200/50">
                   <TournamentBanner {...banners[idx]} />
                   
                   {/* 第二层：滑动区域 + 数量指示器 + Show More */}
@@ -132,7 +132,7 @@ export default function TournamentSection({
       ) : (
         // Grid模式：只显示第一个Tournament
         <div className="px-4">
-          <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-3 shadow-lg border border-gray-200/50">
+          <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-3 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] border border-gray-200/50">
             <TournamentBanner {...banners[0]} />
             
             {/* 数量指示器 */}

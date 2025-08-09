@@ -40,7 +40,7 @@ export default function TournamentBanner({ background, name, endTime, status = '
   }, [endTime]);
 
   return (
-    <div className="relative w-full h-[150px] sm:h-[170px] md:h-[190px] rounded-xl overflow-hidden shadow-md mb-2">
+    <div className="relative w-full h-[150px] sm:h-[170px] md:h-[190px] rounded-xl overflow-hidden shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] mb-2">
       <img src={background} alt={name} className="w-full h-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-black/15 to-transparent pointer-events-none" />
       <div className="absolute top-0 right-0 p-3">

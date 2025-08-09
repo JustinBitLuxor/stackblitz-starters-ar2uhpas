@@ -1,5 +1,7 @@
 "use client";
 import React, { useState, useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+import { useLocale } from 'next-intl';
 import { Trophy, Zap } from 'lucide-react';
 import { getGamesByCategory } from '@/utils/gameData';
 
@@ -224,7 +226,9 @@ const tabs = [
 const MAX_ITEMS = 8;
 
 export default function LatestBetsSection() {
-  const [activeTab, setActiveTab] = useState('latest');
+  const router = useRouter();
+  const locale = useLocale();
+  const [activeTab, setActiveTab] = useState('bigwin'); // 默认显示Big Win，便于测试More按钮
   const [displayItems, setDisplayItems] = useState<BetRecord[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [mockData, setMockData] = useState<BetRecord[]>([]);
@@ -234,6 +238,56 @@ export default function LatestBetsSection() {
   useEffect(() => {
     setMockData(generateMockData());
   }, []);
+
+  // 处理 More 按钮点击
+  const handleMoreClick = (e: React.MouseEvent) => {
+    console.log('🚨 BUTTON CLICKED - EVENT TRIGGERED!');
+    e.preventDefault();
+    e.stopPropagation();
+    
+    // 保存当前页面信息
+    const currentUrl = window.location.href;
+    const currentScrollPosition = window.scrollY;
+    
+    // 立即保存到sessionStorage
+    try {
+      console.log('🔥 MORE BUTTON CLICKED!', { currentUrl, currentScrollPosition });
+      
+      // 保存首页信息，用于从leaderboard返回时恢复
+      sessionStorage.setItem('homepageReturnUrl', currentUrl);
+      sessionStorage.setItem('homepageScrollPosition', currentScrollPosition.toString());
+      
+      // 清除之前的gamePage相关数据，避免影响leaderboard的初始显示
+      sessionStorage.removeItem('gamePageReturnUrl');
+      sessionStorage.removeItem('gamePageScrollPosition');
+      
+      // 立即验证保存是否成功
+      const savedUrl = sessionStorage.getItem('homepageReturnUrl');
+      const savedPos = sessionStorage.getItem('homepageScrollPosition');
+      
+      console.log('🔥 SessionStorage saved:', { savedUrl, savedPos });
+      
+      if (savedUrl !== currentUrl || savedPos !== currentScrollPosition.toString()) {
+        console.error('❌ SessionStorage save failed');
+        return;
+      }
+      
+      console.log('✅ SessionStorage save SUCCESS!');
+      
+    } catch (error) {
+      console.error('❌ SessionStorage error:', error);
+      return;
+    }
+    
+    // 根据当前 tab 跳转到对应的排行榜页面
+    const leaderboardType = activeTab === 'multiplier' ? 'multiplier' : 'bigwin';
+    const targetUrl = `/${locale}/leaderboard?type=${leaderboardType}&from=dashboard&tab=${activeTab}&category=all`;
+    
+    // 使用 setTimeout 确保 sessionStorage 写入完成
+    setTimeout(() => {
+      router.push(targetUrl);
+    }, 50);
+  };
 
   // 使用 useMemo 来稳定依赖项
   const filteredData = React.useMemo(() => {
@@ -395,26 +449,37 @@ export default function LatestBetsSection() {
         {displayItems.map((item, index) => (
           <div 
             key={`${item.id}-${index}-${currentIndex}`}
+            onClick={item.isMoreButton ? handleMoreClick : undefined}
             className={`grid grid-cols-3 gap-3 px-3 py-2 transition-all duration-500 ${
               index % 2 === 1 ? 'bg-gray-100 dark:bg-gray-800/50 rounded-md' : ''
             } ${
               isAnimating && index === 0 ? 'opacity-50 scale-95' : 'opacity-100 scale-100'
+            } ${
+              item.isMoreButton ? 'cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-800/30' : ''
             }`}
           >
             {/* 游戏信息 */}
             <div className="flex items-center gap-2">
               <div className="w-8 h-8 rounded overflow-hidden flex-shrink-0">
-                <img 
-                  src={item.gameCover} 
-                  alt={item.gameName}
-                  className="w-full h-full object-cover"
-                  onError={(e) => {
-                    e.currentTarget.src = '/images/game-placeholder.jpg';
-                  }}
-                />
+                {item.isMoreButton ? (
+                  <div className="w-full h-full bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center">
+                    <span className="text-white text-xs font-bold">→</span>
+                  </div>
+                ) : (
+                  <img 
+                    src={item.gameCover} 
+                    alt={item.gameName}
+                    className="w-full h-full object-cover"
+                    onError={(e) => {
+                      e.currentTarget.src = '/images/game-placeholder.jpg';
+                    }}
+                  />
+                )}
               </div>
               <div className="min-w-0 flex-1">
-                <div className="text-xs font-medium text-gray-900 dark:text-white truncate leading-tight">
+                <div className={`text-xs font-medium truncate leading-tight ${
+                  item.isMoreButton ? 'text-blue-600 dark:text-blue-400 font-semibold' : 'text-gray-900 dark:text-white'
+                }`}>
                   {item.gameName}
                 </div>
                 <div className="text-[10px] text-gray-500 dark:text-gray-400 leading-tight">
@@ -425,75 +490,73 @@ export default function LatestBetsSection() {
 
             {/* 玩家信息 - 显示头像、VIP等级和脱敏昵称 */}
             <div className="flex items-center justify-center gap-2">
-              <div className="relative">
-                <div className="w-6 h-6 rounded-full overflow-hidden flex-shrink-0">
-                  <img 
-                    src={item.playerAvatar} 
-                    alt={item.player}
-                    className="w-full h-full object-cover"
-                    onError={(e) => {
-                      e.currentTarget.src = '/images/vip/persona/8fcfd0d02a3d367898f49563faa1e532.avif';
-                    }}
-                  />
+              {item.isMoreButton ? (
+                <div className="text-xs text-gray-500 dark:text-gray-400">
+                  View All
                 </div>
-                
-                {/* VIP等级 */}
-                {item.vipLevel && (
-                  <div className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-red-500 rounded-full flex items-center justify-center text-[8px] font-bold text-white">
-                    {item.vipLevel}
+              ) : (
+                <>
+                  <div className="relative">
+                    <div className="w-6 h-6 rounded-full overflow-hidden flex-shrink-0">
+                      <img 
+                        src={item.playerAvatar} 
+                        alt={item.player}
+                        className="w-full h-full object-cover"
+                        onError={(e) => {
+                          e.currentTarget.src = '/images/vip/persona/8fcfd0d02a3d367898f49563faa1e532.avif';
+                        }}
+                      />
+                    </div>
+                    
+                    {/* VIP等级 */}
+                    {item.vipLevel && (
+                      <div className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-red-500 rounded-full flex items-center justify-center text-[8px] font-bold text-white">
+                        {item.vipLevel}
+                      </div>
+                    )}
                   </div>
-                )}
-              </div>
-              
-              {/* 脱敏昵称 */}
-              <div className="text-xs text-gray-600 dark:text-gray-400 truncate">
-                {generateMaskedNickname()}
-              </div>
+                  
+                  {/* 脱敏昵称 */}
+                  <div className="text-xs text-gray-600 dark:text-gray-400 truncate">
+                    {generateMaskedNickname()}
+                  </div>
+                </>
+              )}
             </div>
 
             {/* 盈利信息 - 优化各tab的色值 */}
             <div className="flex items-center gap-1.5 justify-end">
-              {/* 倍数显示（仅High Multiplier标签） */}
-              {activeTab === 'multiplier' && item.multiplier && (
-                <div className="flex items-center gap-1 bg-gradient-to-r from-green-500 to-teal-600 text-white px-1.5 py-0.5 rounded text-[10px] font-bold">
-                  <Zap className="w-2.5 h-2.5" />
-                  <span>{item.multiplier}x</span>
+              {item.isMoreButton ? (
+                <div className="text-lg text-gray-400 dark:text-gray-500 transition-all duration-200 hover:text-gray-600 dark:hover:text-gray-400">
+                  →
                 </div>
+              ) : (
+                <>
+                  {/* 倍数显示（仅High Multiplier标签） */}
+                  {activeTab === 'multiplier' && item.multiplier && (
+                    <div className="flex items-center gap-1 bg-gradient-to-r from-green-500 to-teal-600 text-white px-1.5 py-0.5 rounded text-[10px] font-bold">
+                      <Zap className="w-2.5 h-2.5" />
+                      <span>{item.multiplier}x</span>
+                    </div>
+                  )}
+                  
+                  {/* 盈利金额 - 优化各tab的色值 */}
+                  <div className={`text-right ${
+                    activeTab === 'bigwin' ? 'text-yellow-600 dark:text-yellow-400' :
+                    activeTab === 'multiplier' ? 'text-green-600 dark:text-green-400' :
+                    'text-purple-600 dark:text-purple-400' // Latest Win改为紫色，更符合系统盈利数据
+                  }`}>
+                    <div className="text-xs font-bold">
+                      {activeTab === 'latest' ? formatLatestAmount(item.profit) : formatAmount(item.profit)}
+                    </div>
+                  </div>
+                </>
               )}
-              
-              {/* 盈利金额 - 优化各tab的色值 */}
-              <div className={`text-right ${
-                activeTab === 'bigwin' ? 'text-yellow-600 dark:text-yellow-400' :
-                activeTab === 'multiplier' ? 'text-green-600 dark:text-green-400' :
-                'text-purple-600 dark:text-purple-400' // Latest Win改为紫色，更符合系统盈利数据
-              }`}>
-                <div className="text-xs font-bold">
-                  {activeTab === 'latest' ? formatLatestAmount(item.profit) : formatAmount(item.profit)}
-                </div>
-              </div>
             </div>
           </div>
         ))}
         
-        {/* More按钮 - 仅在Big Win和High Multiplier显示 */}
-        {(activeTab === 'bigwin' || activeTab === 'multiplier') && (
-          <div className="flex items-center justify-between px-3 py-2 transition-all duration-500 hover:bg-gray-50 dark:hover:bg-gray-800/30 cursor-pointer bg-gray-100 dark:bg-gray-800/50 rounded-md">
-            {/* 左侧 - More按钮内容 */}
-            <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded overflow-hidden flex-shrink-0 bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center">
-                <span className="text-white text-xs font-bold">→</span>
-              </div>
-              <div className="text-sm font-medium text-gray-900 dark:text-white">
-                {activeTab === 'bigwin' ? 'More Big Wins' : 'More High Multipliers'}
-              </div>
-            </div>
 
-            {/* 右侧 - 箭头 */}
-            <div className="text-gray-500 dark:text-gray-400">
-              <span className="text-lg">→</span>
-            </div>
-          </div>
-        )}
       </div>
     </div>
   );

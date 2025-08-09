@@ -9,7 +9,7 @@ const SearchBar: React.FC = () => {
         <input
           type="text"
           placeholder="Search games..."
-          className="w-full px-4 py-3 pl-12 bg-white border border-gray-200 rounded-xl shadow-sm focus:outline-none focus:ring-2  focus:border-transparent"
+          className="w-full px-4 py-3 pl-12 bg-white border border-gray-200 rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm focus:outline-none focus:ring-2  focus:border-transparent"
         />
         <svg
           className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400"

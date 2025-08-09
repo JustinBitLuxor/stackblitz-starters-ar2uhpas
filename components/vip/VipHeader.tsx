@@ -55,7 +55,7 @@ const VipHeader: React.FC<VipHeaderProps> = ({
         </p>
 
         {/* Join Now 按钮 */}
-        <button className="mt-6 px-6 py-3 bg-orange-400 rounded-full text-white font-semibold shadow-lg hover:scale-105 transition">
+        <button className="mt-6 px-6 py-3 bg-orange-400 rounded-full text-white font-semibold shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] hover:scale-105 transition">
           Join Now
         </button>
       </div>

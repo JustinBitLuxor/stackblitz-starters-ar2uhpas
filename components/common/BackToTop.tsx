@@ -49,7 +49,7 @@ export default function BackToTop() {
   return (
     <button
       onClick={scrollToTop}
-      className={`fixed bottom-20 right-4 w-12 h-12 text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 ease-out z-40 ${
+      className={`fixed bottom-20 right-4 w-12 h-12 text-white rounded-full shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] hover:shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-xl transition-all duration-300 ease-out z-40 ${
         isVisible 
           ? 'opacity-100 translate-y-0 scale-100' 
           : 'opacity-0 translate-y-4 scale-95 pointer-events-none'

@@ -96,7 +96,7 @@ const GameCard: React.FC<GameCardProps> = ({
   return (
     <div
       ref={cardRef}
-      className={`relative overflow-hidden bg-gray-100 ${sizeStyles.borderRadius} shadow-sm hover:shadow-lg transition-all duration-300 cursor-pointer group ${className}`}
+      className={`relative overflow-hidden bg-gray-100 ${sizeStyles.borderRadius} shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm hover:shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] transition-all duration-300 cursor-pointer group ${className}`}
       onClick={onClick}
     >
       {/* 游戏封面图 */}
@@ -133,7 +133,7 @@ const GameCard: React.FC<GameCardProps> = ({
               <img
                 src={providerLogo}
                 alt={providerName}
-                className="w-full h-full object-contain filter drop-shadow-sm"
+                className="w-full h-full object-contain filter drop-shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm"
                 onError={() => setProviderLogoError(true)}
               />
             ) : (
@@ -149,7 +149,7 @@ const GameCard: React.FC<GameCardProps> = ({
           {/* 厂商名称 - 单行显示，自适应等比缩小，超出时省略号 */}
           <div className="flex-1 min-w-0">
             <span
-              className={`${sizeStyles.textSize} text-white font-medium drop-shadow-sm truncate block`}
+              className={`${sizeStyles.textSize} text-white font-medium drop-shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm truncate block`}
               title={providerName}
               style={{
                 fontSize: size === 'small' ? 'clamp(7px, 1.5vw, 10px)' : 'clamp(8px, 2vw, 16px)',

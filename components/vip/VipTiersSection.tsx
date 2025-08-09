@@ -41,7 +41,7 @@ const VipTiersSection: React.FC<VipTiersSectionProps> = ({ className = '' }) => 
         <div className="space-y-4">
           {vipTiers.map((tier, index) => (
             <div key={tier.tier_name}>
-              <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-4">
+              <div className="bg-white rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm border border-gray-100 p-4">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-3">
                     <span className="text-2xl">{tier.icon}</span>

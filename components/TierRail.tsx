@@ -49,7 +49,7 @@ export function TierRail(
             `}>
             <div className={`
               w-14 h-14 rounded-full flex items-center justify-center
-              text-white text-sm shadow-lg ${active ? 'bg-white text-gray-900 ring-4 ring-purple-500'
+              text-white text-sm shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] ${active ? 'bg-white text-gray-900 ring-4 ring-purple-500'
                                                   : colorMap[t.name]}`}>
               {iconMap[t.name]}
             </div>

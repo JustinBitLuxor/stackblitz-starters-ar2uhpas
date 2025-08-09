@@ -21,7 +21,7 @@ const providerNameMap: { [key: string]: string } = {
   'Microgaming': 'Microgaming',
   'NetEnt': 'NetEnt',
   'Playtech': 'Playtech',
-  'Evolution Gaming': 'Evolution_Gaming',
+
   'Hacksaw Gaming': 'Hacksaw_Gaming',
   'Nolimit City': 'Nolimit_City',
   'AvatarUX': 'AvatarUX',
@@ -182,42 +182,7 @@ const categoryGames: { [key: string]: Game[] } = {
   // Casino - Live Casino游戏，按Categories细分（基于实际游戏数据）
   'casino': [
     // Live Game Shows
-    {
-      id: 'casino_show_1',
-      name: 'Crazy Time',
-      cover: '/games/Live88/Loot_Box.jpg',
-      providerLogo: '/providers/Evolution_Gaming.svg',
-      providerName: 'Evolution Gaming',
-      category: 'casino',
-      subCategory: 'Live Game Shows',
-    },
-    {
-      id: 'casino_show_2',
-      name: 'Monopoly Live',
-      cover: '/games/Live88/Live88_Lobby.jpg',
-      providerLogo: '/providers/Evolution_Gaming.svg',
-      providerName: 'Evolution Gaming',
-      category: 'casino',
-      subCategory: 'Live Game Shows',
-    },
-    {
-      id: 'casino_show_3',
-      name: 'Deal or No Deal',
-      cover: '/games/Live_Solutions/Classic_Blackjack.jpg',
-      providerLogo: '/providers/Evolution_Gaming.svg',
-      providerName: 'Evolution Gaming',
-      category: 'casino',
-      subCategory: 'Live Game Shows',
-    },
-    {
-      id: 'casino_show_4',
-      name: 'Dream Catcher',
-      cover: '/games/Live88/Andar_Bahar_1.jpg',
-      providerLogo: '/providers/Evolution_Gaming.svg',
-      providerName: 'Evolution Gaming',
-      category: 'casino',
-      subCategory: 'Live Game Shows',
-    },
+
 
     // Live Baccarat - 基于Live88实际游戏
     {
@@ -1299,11 +1264,7 @@ export async function loadGamesByProvider(providerName: string): Promise<Game[]>
 // 获取指定分类的游戏数据
 export function getGamesByCategory(category: string): Game[] {
   const games = categoryGames[category] || [];
-  console.log(`📊 getGamesByCategory(${category}):`, {
-    count: games.length,
-    hasData: games.length > 0,
-    availableCategories: Object.keys(categoryGames)
-  });
+
   return games;
 }
 
@@ -1351,7 +1312,7 @@ export function getLiveCasinoProviders(): string[] {
     'Live_Solutions',   // 专业的Live Casino厂商，包含Classic Baccarat, Blackjack, Roulette
     'OneTouch',         // 包含Live Casino游戏如Bombay Blackjack, Bombay Roulette, Dragon Tiger
     'Betradar',         // 虚拟体育游戏，虽然不是传统Live Casino，但属于Live类游戏
-    'Evolution Gaming', // 国际知名Live Casino厂商
+
     'Ezugi',           // Live Casino厂商
     'Vivo Gaming',     // Live Casino厂商
     'XPG Gaming',      // Live Casino厂商

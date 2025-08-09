@@ -1,6 +1,8 @@
 "use client";
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { useAuth } from '@/hooks/useAuth';
+import { useLocale } from 'next-intl';
 
 const checkinConfig = [
   { day: 1, reward: 5 },
@@ -33,27 +35,32 @@ const checkinConfig = [
   { day: 28, reward: 200, milestone: true },
 ];
 
-function isLoggedIn() {
-  if (typeof window === 'undefined') return false;
-  return !!localStorage.getItem('token');
-}
-
 export default function CheckInBoard() {
   const router = useRouter();
+  const locale = useLocale();
+  const { isLoggedIn } = useAuth();
   // 假设已签到天数可从后端获取，这里用本地state模拟
   const [checkedDays, setCheckedDays] = useState(3); // 例如已连续签到3天
   const today = checkedDays + 1;
 
   const handleCheckIn = () => {
-    if (!isLoggedIn()) {
-      router.push('/auth');
+    if (!isLoggedIn) {
+      // 保存当前页面信息用于返回时恢复滚动位置
+      const currentUrl = window.location.href;
+      const currentScrollPosition = window.scrollY;
+      
+      // 保存返回URL和滚动位置到sessionStorage
+      sessionStorage.setItem('authReturnUrl', currentUrl);
+      sessionStorage.setItem('authScrollPosition', currentScrollPosition.toString());
+      
+      router.push(`/${locale}/auth?mode=otp`);
       return;
     }
     setCheckedDays(d => Math.min(d + 1, checkinConfig.length));
   };
 
   return (
-    <div className="bg-white rounded-2xl shadow-lg p-4 mt-4 mb-8 max-w-[430px] mx-auto">
+    <div className="bg-white rounded-2xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] p-4 mt-4 mb-8 max-w-[430px] mx-auto">
       <div className="flex items-center justify-between mb-3">
         <div className="font-bold text-lg flex items-center gap-2">⭐ Daily Check-in <span className="text-xs text-yellow-500">{checkedDays}/28</span></div>
         <button className="text-gray-400 hover:text-gray-700 text-2xl font-bold" onClick={() => router.back()}>×</button>
@@ -68,16 +75,16 @@ export default function CheckInBoard() {
             <div
               key={item.day}
               className={`relative flex flex-col items-center justify-center rounded-lg h-14 text-xs font-bold transition-all
-                ${isMilestone ? 'bg-gradient-to-br from-yellow-100 to-yellow-300 text-yellow-700 border-2 border-yellow-400 shadow' :
+                ${isMilestone ? 'bg-gradient-to-br from-yellow-100 to-yellow-300 text-yellow-700 border-2 border-yellow-400 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]' :
                   isChecked ? 'bg-green-100 text-green-600' :
-                  isToday ? 'bg-gray-100 text-gray-400 border-2 border-gray-300 shadow' :
+                  isToday ? 'bg-gray-100 text-gray-400 border-2 border-gray-300 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]' :
                   'bg-gray-100 text-gray-400'}
                 ${isLocked ? 'opacity-60' : ''}`}
             >
               <div className="absolute top-1 left-1 text-[10px] font-semibold text-gray-400">Day {item.day}</div>
               <div className="text-lg font-extrabold">{item.reward}</div>
               <div className="text-[10px]">PHP</div>
-              {isMilestone && <div className="absolute -top-2 -right-2 bg-yellow-400 text-white text-[10px] px-1 rounded shadow">Milestone</div>}
+              {isMilestone && <div className="absolute -top-2 -right-2 bg-yellow-400 text-white text-[10px] px-1 rounded shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]">Milestone</div>}
               {isChecked && <div className="absolute bottom-1 right-1 text-green-500 text-xs">✓</div>}
               {isLocked && <div className="absolute inset-0 flex items-center justify-center"><span className="text-2xl">🔒</span></div>}
             </div>
@@ -85,7 +92,7 @@ export default function CheckInBoard() {
         })}
       </div>
       <button
-        className={`w-full py-3 rounded-xl font-bold text-lg shadow transition
+        className={`w-full py-3 rounded-xl font-bold text-lg shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] transition
           ${today <= checkinConfig.length ? 'bg-gradient-to-r from-purple-500 to-yellow-400 text-white ' : 'bg-gray-200 text-gray-400 cursor-not-allowed'}`}
         onClick={handleCheckIn}
         disabled={today > checkinConfig.length}

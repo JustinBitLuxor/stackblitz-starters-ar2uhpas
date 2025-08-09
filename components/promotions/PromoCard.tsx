@@ -64,14 +64,14 @@ export default function PromoCard({ title, desc, banner, endTime, link, btn = "J
   const badge = getBadge();
 
   return (
-    <div className="bg-[#F4F4F4] rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden group">
+    <div className="bg-[#F4F4F4] rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm hover:shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] transition-all duration-300 overflow-hidden group">
       {/* 活动角标 */}
       {badge && (
         <div className="absolute top-2 left-2 z-10">
           <div
             className={`
               px-2 py-1 text-white text-xs font-bold uppercase tracking-wide
-              rounded-full shadow-md
+              rounded-full shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]
               border border-white/20
             `}
             style={badge.color === 'theme-gradient' ? { background: 'var(--theme-gradient)' } : undefined}
@@ -127,7 +127,7 @@ export default function PromoCard({ title, desc, banner, endTime, link, btn = "J
         {/* 按钮 */}
         <Link href={link}>
           <span 
-            className="inline-block w-full px-3 py-2 rounded-lg text-center text-white font-semibold text-sm shadow-md hover:shadow-lg transition-all duration-200 transform hover:scale-105 flex items-center justify-center gap-1"
+            className="inline-block w-full px-3 py-2 rounded-lg text-center text-white font-semibold text-sm shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] hover:shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] transition-all duration-200 transform hover:scale-105 flex items-center justify-center gap-1"
             style={{ background: 'var(--theme-gradient)' }}
           >
             {btn === 'Join Now' ? (

@@ -97,7 +97,7 @@ export default function GameFilters({
           </button>
           
           {isProviderOpen && (
-            <div className="absolute top-full left-0 right-0 bg-white border border-gray-200 rounded-lg shadow-lg z-20 mt-1 max-h-60 overflow-y-auto">
+            <div className="absolute top-full left-0 right-0 bg-white border border-gray-200 rounded-lg shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] z-20 mt-1 max-h-60 overflow-y-auto">
               <div className="p-2 border-b border-gray-100">
                 <label className="flex items-center p-2 hover:bg-gray-50 rounded cursor-pointer">
                   <input
@@ -140,7 +140,7 @@ export default function GameFilters({
           </button>
           
           {isSortOpen && (
-            <div className="absolute top-full right-0 bg-white border border-gray-200 rounded-lg shadow-lg z-20 mt-1 min-w-[140px]">
+            <div className="absolute top-full right-0 bg-white border border-gray-200 rounded-lg shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] z-20 mt-1 min-w-[140px]">
               {sortOptions.map((option) => (
                 <button
                   key={option.value}

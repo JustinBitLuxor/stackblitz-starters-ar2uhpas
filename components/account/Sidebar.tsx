@@ -1,11 +1,13 @@
 import React from 'react';
 import { useVip } from '@/hooks/useVip';
 import { useRouter } from 'next/navigation';
+import { useLocale } from 'next-intl';
 import { LogOut, User, Crown, Users, Gift, Headphones, HelpCircle, Smartphone, Globe } from 'lucide-react';
 
 const Sidebar: React.FC = () => {
   const { user, isLoggedIn, logout } = useVip();
   const router = useRouter();
+  const locale = useLocale();
 
   const handleLogout = () => {
     logout();
@@ -14,7 +16,7 @@ const Sidebar: React.FC = () => {
   };
 
   return (
-    <aside className="w-full max-w-[430px] mx-auto bg-white rounded-2xl shadow-lg p-4 flex flex-col gap-4 mt-4">
+    <aside className="w-full max-w-[430px] mx-auto bg-white rounded-2xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] p-4 flex flex-col gap-4 mt-4">
       {/* 用户信息 */}
       <div className="flex items-center gap-3 mb-2">
         <div className="w-12 h-12 rounded-full bg-gradient-to-r from-purple-600 to-purple-800 flex items-center justify-center text-2xl font-bold text-white">
@@ -36,7 +38,17 @@ const Sidebar: React.FC = () => {
         </button>
         <button 
           className="w-full text-left py-2 px-3 rounded-lg hover:bg-purple-50 font-medium flex items-center gap-2"
-          onClick={() => router.push('/vip-club')}
+          onClick={() => {
+            // 保存当前页面信息用于返回时恢复滚动位置
+            const currentUrl = window.location.href;
+            const currentScrollPosition = window.scrollY;
+            
+            // 保存返回URL和滚动位置到sessionStorage
+            sessionStorage.setItem('vipClubReturnUrl', currentUrl);
+            sessionStorage.setItem('vipClubScrollPosition', currentScrollPosition.toString());
+            
+            router.push(`/${locale}/vip-club`);
+          }}
         >
           <Crown className="w-4 h-4" />
           VIP Club

@@ -1,7 +1,6 @@
 'use client'
 
 import React from 'react'
-import Image from 'next/image'
 
 interface BrandLogoProps {
   size?: 'sm' | 'md' | 'lg'
@@ -11,23 +10,17 @@ interface BrandLogoProps {
 const BrandLogo: React.FC<BrandLogoProps> = ({ size = 'md', className = '' }) => {
   // 尺寸映射
   const sizeMap = {
-    sm: { width: 32, height: 32, className: 'w-8 h-8' },
-    md: { width: 40, height: 40, className: 'w-10 h-10' },
-    lg: { width: 64, height: 64, className: 'w-16 h-16' }
+    sm: { fontSize: 'text-sm', className: 'text-sm' },
+    md: { fontSize: 'text-base', className: 'text-base' },
+    lg: { fontSize: 'text-xl', className: 'text-xl' }
   }
   
-  const { width, height, className: sizeClass } = sizeMap[size]
+  const { fontSize, className: sizeClass } = sizeMap[size]
   
   return (
-    <div className={`${sizeClass} ${className}`}>
-      <Image 
-        src="/images/king_logo/king-0.png"
-        alt="KING.PH Logo"
-        width={width}
-        height={height}
-        className="w-full h-full object-contain"
-        priority
-      />
+    <div className={`font-bold text-gray-800 ${sizeClass} ${className}`}>
+      <span className="text-orange-500">KING</span>
+      <span className="text-gray-600">.PH</span>
     </div>
   )
 }

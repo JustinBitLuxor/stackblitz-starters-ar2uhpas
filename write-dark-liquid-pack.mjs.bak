@@ -1,0 +1,208 @@
+import { writeFileSync as W, mkdirSync as M, existsSync as E, readFileSync as R } from 'fs';
+import { dirname, join } from 'path';
+
+const w = (p, c) => { const f = join(process.cwd(), p); M(dirname(f), { recursive: true }); W(f, c.trimStart() + '\n', 'utf8'); console.log('✓', p); };
+
+function upsertJSON(p, updater) {
+  const f = join(process.cwd(), p);
+  let json = {};
+  if (E(f)) { try { json = JSON.parse(R(f, 'utf8')); } catch { json = {}; } }
+  updater(json);
+  M(dirname(f), { recursive: true });
+  W(f, JSON.stringify(json, null, 2) + '\n', 'utf8');
+  console.log('✓', p);
+}
+
+/* 1) README 指南（给 Cursor 的总指令） */
+w('README-cursor-brief.md', `
+# Dark "Liquid Glass" 全库改造任务包（交给 Cursor）
+
+**目标**：把整个项目迁移到深色液态玻璃风格，统一色板、卡片、按钮、进度条与吸顶玻璃头，视觉对齐附件参考图。
+
+## 一次性总指令（复制给 Cursor，并附上参考图）
+Goal: Migrate the whole project to a unified Dark “Liquid Glass” design (same as the attached reference). Do it repo-wide, not just Rewards.
+
+Phases:
+1) Create a design-tokens layer + helpers (CSS variables + Tailwind utilities).
+2) Replace hard-coded light colors with tokens.
+3) Convert common wrappers to glass cards, glowing CTA, thick gradient progress.
+4) Ensure sticky glass headers, safe-area paddings, and consistent typography (Poppins 600/700/800).
+5) Add a codemod script and run it on /app, /components.
+
+Rules (strict):
+- Base bg: #0B0D12 with two radial gradients (left-top blue-gray, right-top purple).
+- Glass surface: rgba(255,255,255,.06) + backdrop-filter: blur(12px) + 1px border (white/6%).
+- Card radius 16–20; deep shadow 0 18px 42px -16px rgba(0,0,0,.65).
+- Primary pill gradient: #7B4DFF → #F04495 (with glow).
+- CTA gradient: #FFB300 → #FF8A00 (with glow).
+- Do NOT invent new colors. Use tokens only.
+
+Deliverables:
+- Modify tailwind + globals as below.
+- Add scripts/theme-migrate.cjs and run it.
+- Update shared wrappers (headers, nav, cards, buttons, progress) to use helpers.
+- Report changed files list.
+
+## 需要 Cursor 创建/覆盖的关键文件
+- \`app/globals.css\`：主题变量 + helpers（glass/card/btn-cta/pill/progress）
+- \`postcss.config.js\`：Tailwind v4 插件
+- \`tsconfig.json\`：路径别名 \`@/*\`
+- \`scripts/theme-migrate.cjs\`：自动迁移脚本（批量替换白色系样式）
+
+## 视觉 Tokens（globals.css 中已提供）
+\`\`\`css
+:root{
+  --bg:#0B0D12; --card:#101421; --card-dark:#121725;
+  --glass:rgba(255,255,255,.06); --border:rgba(255,255,255,.06);
+  --pill-from:#7B4DFF; --pill-to:#F04495;
+  --cta-from:#FFB300; --cta-to:#FF8A00;
+  --text-hi:#FFFFFF; --text-mid:#E6E9EF; --text-low:#9CA3AF;
+  --shadow-card:0 14px 36px -12px rgba(0,0,0,.32);
+  --shadow-card-dark:0 18px 42px -16px rgba(0,0,0,.65);
+  --glow-pill:0 0 18px #9D6BFF; --glow-cta:0 0 14px rgba(255,190,90,.65);
+}
+\`\`\`
+
+## 组件与样式规则（让 Cursor 全局替换）
+- 所有页面头部改为 **sticky glass**，滚动保留模糊。
+- 纯白容器统一改为 **.card**（大圆角 16–20 + 深阴影）。
+- 所有主 CTA（加入、领取、提现）改为 **.btn-cta**（橙金渐变+光晕）。
+- 选中标签/胶囊改为 **.pill**（紫→粉渐变+光晕）。
+- 进度条统一为 **10px 粗**，使用 \`.progress-track\` + \`.progress-fill\`。
+- 字体统一 **Poppins 600/700/800**，白/淡金色层级文本。
+- 移除硬编码颜色（#fff/#000/#e5e7eb 等），全部走 tokens 或 tailwind。
+
+## 自检清单
+[ ] Base dark + radial gradients 生效  
+[ ] 全站容器替换为 .card/.glass 风格  
+[ ] CTA/Claim 按钮为橙金渐变并带 glow  
+[ ] Tabs 选中为紫→粉渐变胶囊  
+[ ] 进度条 10px 粗且发光  
+[ ] 顶部吸顶玻璃滚动稳定  
+[ ] 字体 Poppins 600/700/800  
+[ ] 无硬编码浅色；均使用 tokens 或 tailwind 变体  
+`);
+
+/* 2) 全局样式（深色液态玻璃 + helpers） */
+w('app/globals.css', `
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap');
+
+:root{
+  --bg:#0B0D12; --card:#101421; --card-dark:#121725;
+  --glass:rgba(255,255,255,.06); --border:rgba(255,255,255,.06);
+  --pill-from:#7B4DFF; --pill-to:#F04495;
+  --cta-from:#FFB300; --cta-to:#FF8A00;
+  --text-hi:#FFFFFF; --text-mid:#E6E9EF; --text-low:#9CA3AF;
+  --shadow-card:0 14px 36px -12px rgba(0,0,0,.32);
+  --shadow-card-dark:0 18px 42px -16px rgba(0,0,0,.65);
+  --glow-pill:0 0 18px #9D6BFF; --glow-cta:0 0 14px rgba(255,190,90,.65);
+}
+
+html,body{height:100%}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 1200px at 10% -10%, #1a1f2f 0%, transparent 50%),
+    radial-gradient(900px 900px at 120% 10%, #2a1138 0%, transparent 40%),
+    var(--bg);
+  color:var(--text-mid);
+  font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";
+}
+
+/* Helpers */
+.glass{
+  background: color-mix(in oklab, white 10%, transparent);
+  background-color: var(--glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border:1px solid var(--border);
+  border-radius: 16px;
+}
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)), var(--card);
+  border:1px solid var(--border);
+  box-shadow: var(--shadow-card);
+  border-radius:16px;
+}
+.btn-cta{
+  background-image: linear-gradient(90deg,var(--cta-from),var(--cta-to));
+  color:#fff; filter: drop-shadow(var(--glow-cta));
+}
+.pill{
+  background-image: linear-gradient(90deg,var(--pill-from),var(--pill-to));
+  box-shadow: var(--glow-pill);
+  color:#fff;
+}
+.progress-track{ height:10px; border-radius:999px; background:rgba(255,255,255,.08); }
+.progress-fill{
+  height:100%; border-radius:999px;
+  background-image: linear-gradient(90deg,var(--pill-from),var(--pill-to));
+  box-shadow:0 0 10px rgba(157,107,255,.55);
+  transition:width .28s ease;
+}
+
+/* 数字扫光（大金额） */
+@keyframes sweep-twice{0%,20%,50%,70%,100%{background-position:200% 0}10%,60%{background-position:-200% 0}}
+.animate-sweep-twice{animation:sweep-twice 2s ease-in-out forwards}
+`);
+
+/* 3) PostCSS (Tailwind v4) */
+w('postcss.config.js', `
+module.exports = { plugins: { '@tailwindcss/postcss': {} } };
+`);
+
+/* 4) tsconfig 别名（保留原配置基础上补 paths） */
+upsertJSON('tsconfig.json', (j)=>{
+  j.compilerOptions ??= {};
+  j.compilerOptions.baseUrl = j.compilerOptions.baseUrl || '.';
+  j.compilerOptions.paths = { ...(j.compilerOptions.paths||{}), "@/*": ["*"] };
+});
+
+/* 5) 自动迁移脚本：批量把白色系类名替换为深色风格 */
+w('scripts/theme-migrate.cjs', `
+#!/usr/bin/env node
+// 扫描 app/src/components/pages，替换常见“白色系”Tailwind 类为深色液态玻璃风格。
+const fs = require('fs'); const path = require('path');
+const roots = ['app','src/app','components','pages'];
+const exts = new Set(['.tsx','.jsx','.ts','.js','.css','.scss','.mdx']);
+
+const REPLACES = [
+  // 背景/容器
+  [/bg-white(\b|-)/g, 'bg-white/5'],           // 基础弱化，人工再改成 .card/.glass
+  [/bg-gray-50\b/g, 'bg-white/5'],
+  [/bg-gray-100\b/g, 'bg-white/10'],
+  [/bg-slate-100\b/g, 'bg-white/10'],
+  [/border-gray-200\b/g, 'border-white/10'],
+  // 文字
+  [/text-gray-900\b/g, 'text-white'],
+  [/text-gray-800\b/g, 'text-white'],
+  [/text-gray-700\b/g, 'text-zinc-200'],
+  [/text-gray-500\b/g, 'text-zinc-400'],
+  // 按钮（先替换为通用，再人工改成 .btn-cta）
+  [/bg-(?:amber|yellow|orange)-500\b/g, 'bg-gradient-to-r from-[#FFB300] to-[#FF8A00] text-white'],
+  // 进度条加粗
+  [/h-1(?:\\.5)?\\b/g, 'h-2.5'],
+  // 常见阴影加深
+  [/shadow(?:-md|-lg)?\\b/g, 'shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]'],
+];
+
+function walk(dir){
+  if(!fs.existsSync(dir)) return;
+  for(const name of fs.readdirSync(dir)){
+    const p = path.join(dir, name);
+    const st = fs.statSync(p);
+    if(st.isDirectory()) walk(p);
+    else if(exts.has(path.extname(p))){
+      let s = fs.readFileSync(p, 'utf8'); const orig = s;
+      REPLACES.forEach(([re, to]) => s = s.replace(re, to));
+      if(s !== orig){ fs.writeFileSync(p, s); console.log('✓ patched', p); }
+    }
+  }
+}
+roots.forEach(walk);
+console.log('Done. 请人工把主要容器升级为 <div class="card"> 或 <div class="glass">，主CTA替换为 .btn-cta，选中胶囊用 .pill。');
+`);
+
+console.log('\n🎉 已写入：README-cursor-brief.md、globals.css、postcss.config.js、tsconfig paths、scripts/theme-migrate.cjs');
+console.log('下一步：把参考效果图拖进 Cursor，对它说“按 README-cursor-brief.md 全库改造”，然后运行 scripts/theme-migrate.cjs。');

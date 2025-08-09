@@ -281,7 +281,7 @@ export default function VipOverview() {
                 className={`vip-card flex-shrink-0 flex flex-col items-center cursor-pointer transition-all duration-300 ease-out hover:scale-105 active:scale-95 ${isActive ? 'scale-125 opacity-100 z-30' : distance === 1 ? 'scale-100 opacity-70 z-20' : 'scale-75 opacity-40 z-10'}`}
                 style={{ width: '120px' }}
               >
-                <div className={`relative w-20 h-20 rounded-full flex items-center justify-center mb-2 transition-all duration-300 ${isActive ? `bg-gradient-to-br ${glowColors[tier.name]} shadow-2xl ring-4` : 'bg-gray-200 shadow-md hover:shadow-lg'}`}>
+                <div className={`relative w-20 h-20 rounded-full flex items-center justify-center mb-2 transition-all duration-300 ${isActive ? `bg-gradient-to-br ${glowColors[tier.name]} shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-2xl ring-4` : 'bg-gray-200 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] hover:shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]'}`}>
                   {isActive && (
                     <>
                       <div className={`absolute inset-0 rounded-full blur-md animate-pulse opacity-60 bg-gradient-to-r ${glowColors[tier.name]}`} />
@@ -293,7 +293,7 @@ export default function VipOverview() {
                     alt={tier.name}
                     width={48}
                     height={48}
-                    className={`relative z-10 transition-all duration-300 ${isActive ? 'drop-shadow-lg' : 'grayscale'}`}
+                    className={`relative z-10 transition-all duration-300 ${isActive ? 'drop-shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]' : 'grayscale'}`}
                   />
                 </div>
                 <span className={`text-sm font-medium transition-all duration-300 ${isActive ? 'text-gray-900 font-bold' : 'text-gray-600'}`}>{tier.name}</span>
@@ -305,11 +305,11 @@ export default function VipOverview() {
 
       {/* 详细信息展示区域 */}
       <div className="mt-4 px-4">
-        <div className="bg-white/90 backdrop-blur-sm rounded-xl shadow-sm border border-gray-100 p-4 relative">
+        <div className="bg-white/90 backdrop-blur-sm rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm border border-gray-100 p-4 relative">
           <div className="flex items-start gap-3">
             {/* 等级图标 */}
             <div className="relative flex-shrink-0">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-purple-50 to-pink-50 flex items-center justify-center shadow-sm border border-purple-100/30">
+              <div className="w-12 h-12 rounded-full bg-gradient-to-br from-purple-50 to-pink-50 flex items-center justify-center shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm border border-purple-100/30">
                 <Image
                   src={vipTiers[currentIndex].image}
                   alt={vipTiers[currentIndex].name}
@@ -337,7 +337,7 @@ export default function VipOverview() {
               {/* XP范围和描述 */}
               <div className="space-y-1">
                 <div className="flex items-center gap-1.5">
-                  <div className="w-1.5 h-1.5 bg-purple-400 rounded-full flex-shrink-0"></div>
+                  <div className="w-1.5 h-2.5 bg-purple-400 rounded-full flex-shrink-0"></div>
                   <span className="text-xs text-gray-600 font-medium">
                     {vipTiers[currentIndex].xpRange}
                   </span>
@@ -354,7 +354,7 @@ export default function VipOverview() {
             <span className="text-xs text-gray-400 font-medium">
               {currentIndex + 1}/{vipTiers.length}
             </span>
-            <div className="w-12 h-1 bg-gray-200 rounded-full overflow-hidden">
+            <div className="w-12 h-2.5 bg-gray-200 rounded-full overflow-hidden">
               <div 
                 className="h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full transition-all duration-500"
                 style={{ 
@@ -374,7 +374,7 @@ export default function VipOverview() {
             onClick={() => setActiveTab('rewards')}
             className={`flex-1 py-2 px-3 rounded-md text-sm font-medium transition-all duration-200 ${
               activeTab === 'rewards'
-                ? 'bg-white text-purple-600 shadow-sm'
+                ? 'bg-white text-purple-600 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm'
                 : 'text-gray-600 hover:text-gray-800'
             }`}
           >
@@ -384,7 +384,7 @@ export default function VipOverview() {
             onClick={() => setActiveTab('perks')}
             className={`flex-1 py-2 px-3 rounded-md text-sm font-medium transition-all duration-200 ${
               activeTab === 'perks'
-                ? 'bg-white text-purple-600 shadow-sm'
+                ? 'bg-white text-purple-600 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm'
                 : 'text-gray-600 hover:text-gray-800'
             }`}
           >
@@ -394,7 +394,7 @@ export default function VipOverview() {
             onClick={() => setActiveTab('missions')}
             className={`flex-1 py-2 px-3 rounded-md text-sm font-medium transition-all duration-200 ${
               activeTab === 'missions'
-                ? 'bg-white text-purple-600 shadow-sm'
+                ? 'bg-white text-purple-600 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm'
                 : 'text-gray-600 hover:text-gray-800'
             }`}
           >
@@ -403,7 +403,7 @@ export default function VipOverview() {
         </div>
 
         {/* Tab 内容 */}
-        <div className="bg-white/90 backdrop-blur-sm rounded-xl shadow-sm border border-gray-100 p-4">
+        <div className="bg-white/90 backdrop-blur-sm rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm border border-gray-100 p-4">
           {activeTab === 'rewards' ? (
             <div className="space-y-3">
               {/* 返水比例 */}

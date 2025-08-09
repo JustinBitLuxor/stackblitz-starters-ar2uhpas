@@ -22,7 +22,7 @@ const banners = [
 
 function BannerCard({ type, src, title, subtitle, playingCount, buttonText, buttonType }: any) {
   return (
-    <div className="relative w-full h-40 bg-black mb-2 rounded-xl overflow-hidden shadow-lg">
+    <div className="relative w-full h-40 bg-black mb-2 rounded-xl overflow-hidden shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]">
       {type === 'video' ? (
         <video src={src} autoPlay loop muted className="w-full h-full object-cover" />
       ) : (
@@ -31,7 +31,7 @@ function BannerCard({ type, src, title, subtitle, playingCount, buttonText, butt
       {/* 左下角蒙层 */}
       {type === 'video' && (
         <div className="absolute left-3 bottom-3 flex items-center bg-black/60 backdrop-blur-sm rounded-full px-2.5 py-1 text-white text-xs">
-          <span className="w-1.5 h-1.5 bg-green-400 rounded-full mr-1.5 inline-block" />
+          <span className="w-1.5 h-2.5 bg-green-400 rounded-full mr-1.5 inline-block" />
           {playingCount?.toLocaleString()} playing
         </div>
       )}
@@ -46,7 +46,7 @@ function BannerCard({ type, src, title, subtitle, playingCount, buttonText, butt
         {buttonText}
       </button>
       {/* 标题和副标题 */}
-      <div className="absolute left-3 bottom-8 text-white drop-shadow-lg">
+      <div className="absolute left-3 bottom-8 text-white drop-shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]">
         <div className="text-base font-bold">{title}</div>
         {subtitle && <div className="text-xs opacity-90">{subtitle}</div>}
       </div>

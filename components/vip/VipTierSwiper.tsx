@@ -25,7 +25,7 @@ export default function VipTierSwiper({ currentXP }: Props) {
           return (
             <div
               key={tier.level}
-              className="snap-start flex-shrink-0 w-[160px] rounded-2xl bg-white/10 backdrop-blur-md p-4 text-center shadow-md"
+              className="snap-start flex-shrink-0 w-[160px] rounded-2xl bg-white/10 backdrop-blur-md p-4 text-center shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]"
             >
               <VipBadge level={tier.level} size={48} className="mx-auto" />
               <p className="mt-2 font-semibold text-[15px] text-purple-100">{tier.level}</p>

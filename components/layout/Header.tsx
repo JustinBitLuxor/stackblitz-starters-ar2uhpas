@@ -1,178 +1,261 @@
-'use client'
+'use client';
 
-import Link from 'next/link'
-import { usePathname, useRouter } from 'next/navigation'
-import { useEffect, useState } from 'react'
-import { Search, Zap, Bell, Wallet, Headphones } from 'lucide-react'
-import { useVip } from '@/hooks/useVip'
-import { useTheme } from '@/theme/ThemeProvider'
-import BrandLogo from '@/components/common/BrandLogo'
-import Image from 'next/image'
+import React from 'react';
+import { usePathname, useRouter } from 'next/navigation';
+import { useTranslations } from 'next-intl';
+import Link from 'next/link';
+import { ArrowLeft, Bell, Search, User, Plus, Headphones } from 'lucide-react';
+import { useAuth } from '@/hooks/useAuth';
 
 export default function Header() {
-  const pathname = usePathname()
-  const router = useRouter()
-  const [scrolled, setScrolled] = useState(false)
-  const { user, isLoggedIn } = useVip()
-  const { theme, colorMode } = useTheme()
+  const pathname = usePathname();
+  const router = useRouter();
+  const t = useTranslations();
+  const { isLoggedIn } = useAuth();
 
-  // 模拟账户数据
-  const bonusBalance = 0.00 // 奖金余额
-  const cashBalance = 125000.90 // 现金余额
-
-  // 格式化金额显示 - 优化显示格式
-  const formatAmount = (amount: number) => {
-    // 如果金额为0，显示0.00
-    if (amount === 0) {
-      return '0.00';
-    }
-    // 否则显示完整金额，去除末尾的0
-    const formatted = amount.toLocaleString('en-US', {
-      minimumFractionDigits: 0,
-      maximumFractionDigits: 2
-    });
-    // 去除末尾的.00或.0
-    return formatted.replace(/\.?0+$/, '');
-  };
-
-  // 处理客服点击
-  const handleCustomerService = () => {
-    // Tawk.to 客服聊天嵌入
+  // 打开第三方客服
+  const openCustomerService = () => {
     if (typeof window !== 'undefined' && (window as any).Tawk_API) {
-      const tawkAPI = (window as any).Tawk_API;
-      
-      try {
-        // 使用官方API切换聊天窗口显示状态
-        if (tawkAPI.toggle) {
-          tawkAPI.toggle();
-        } else if (tawkAPI.maximize) {
-          tawkAPI.maximize();
-        } else {
-          console.log('Tawk.to API methods not available');
-        }
-      } catch (error) {
-        console.log('Tawk.to API error:', error);
-      }
-    } else {
-      console.log('Customer service clicked - Tawk.to not loaded');
+      (window as any).Tawk_API.maximize();
     }
   };
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 10)
-    }
-    window.addEventListener('scroll', handleScroll)
-    return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
-
-  return (
-    <header className={`fixed top-0 left-0 w-full z-50 transition-colors duration-200 ${colorMode === 'dark' ? 'bg-gray-900' : 'bg-white'}`}>
-      <div className="max-w-[430px] mx-auto px-4 py-2 flex items-center justify-between">
-        {/* 品牌Logo */}
-        <Link href="/" className="flex items-center gap-2">
-          <BrandLogo size="md" />
-        </Link>
-
-        {/* 右侧内容 - 根据登录状态显示不同内容 */}
-        {isLoggedIn ? (
-          <div className="flex items-center gap-3">
-            {/* 钱包组合区域 */}
-            <div className="flex items-center">
-              {/* 余额显示区域 */}
-              <button 
-                onClick={() => router.push('/Wallet')}
-                className={`flex items-center gap-2 px-3 py-1.5 transition-all duration-200 hover:shadow-md group ${
-                  colorMode === 'dark' 
-                    ? 'bg-gray-800/60 border border-gray-700/50 hover:bg-gray-700/70' 
-                    : 'bg-gray-50/80 border border-gray-200/80 hover:bg-gray-100/90'
-                } rounded-lg`}
-              >
-                {/* 奖金余额 */}
-                <div className="flex items-center gap-1">
-                  <Image 
-                    src="/wallet/k.png" 
-                    alt="Bonus" 
-                    width={18} 
-                    height={18} 
-                    className="w-4.5 h-4.5"
-                  />
-                  <span className={`text-xs font-semibold transition-colors duration-200 ${
-                    colorMode === 'dark' ? 'text-yellow-400' : 'text-yellow-600'
-                  }`}>
-                    {formatAmount(bonusBalance)}
-                  </span>
-                </div>
-                
-                {/* 分隔符 - 弱化效果 */}
-                <span className={`text-xs ${colorMode === 'dark' ? 'text-gray-600' : 'text-gray-300'}`}>|</span>
-                
-                {/* 现金余额 */}
-                <div className="flex items-center gap-1">
-                  <Image 
-                    src="/wallet/php.png" 
-                    alt="Cash" 
-                    width={20} 
-                    height={20} 
-                    className="w-5 h-5"
-                  />
-                  <span className={`text-xs font-semibold transition-colors duration-200 ${
-                    colorMode === 'dark' ? 'text-white' : 'text-gray-900'
-                  }`}>
-                    {formatAmount(cashBalance)}
-                  </span>
-                </div>
-
-                {/* 钱包图标提示 */}
-                <Wallet className={`w-3 h-3 transition-all duration-200 ${
-                  colorMode === 'dark' 
-                    ? 'text-gray-500 group-hover:text-gray-400' 
-                    : 'text-gray-400 group-hover:text-gray-500'
-                }`} />
-              </button>
-            </div>
-
-            {/* 通知图标 */}
-            <button className="relative p-1 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200">
-              <Bell className="w-4 h-4 text-gray-600 dark:text-gray-400" />
-              {/* 通知红点 */}
-              <div className="absolute -top-0.5 -right-0.5 w-2 h-2 bg-red-500 rounded-full"></div>
-            </button>
-
-            {/* 客服图标 */}
+  // 获取页面信息
+  const getPageInfo = () => {
+    if (pathname.includes('/rewards')) {
+      return {
+        title: 'Rewards',
+        showBack: false,
+        actions: isLoggedIn ? (
+          <div className="flex items-center gap-1">
+            {/* 客服按钮 */}
             <button 
-              onClick={handleCustomerService}
-              className="relative p-1 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200"
+              onClick={openCustomerService}
+              className="p-2 rounded-full hover:bg-gray-100 transition-colors"
             >
-              <Headphones className="w-4 h-4 text-gray-600 dark:text-gray-400" />
+              <Headphones className="h-5 w-5 text-gray-600" />
+            </button>
+            {/* 通知按钮 */}
+            <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+              <Bell className="h-5 w-5 text-gray-600" />
+            </button>
+            {/* 用户按钮 */}
+            <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+              <User className="h-5 w-5 text-gray-600" />
             </button>
           </div>
         ) : (
-          <div className="flex items-center gap-2">
-            <Link
-              href="/auth?mode=otp"
-              className={`text-sm font-medium transition-colors ${colorMode === 'dark' ? 'text-gray-300 hover:text-white' : 'text-gray-600 hover:text-gray-900'}`}
-            >
-              Login
-            </Link>
-            <Link
-              href="/auth?mode=otp"
-              className="text-white text-xs font-semibold py-2 px-4 rounded-full shadow-md hover:shadow-lg transition-all duration-200 hover:scale-105"
-              style={{ background: 'var(--theme-gradient)' }}
-            >
-              Join & Get ₱7,888 Free
-            </Link>
-
-            {/* 客服图标 */}
+          <div className="flex items-center gap-1">
+            {/* 未登录：登录按钮 */}
             <button 
-              onClick={handleCustomerService}
-              className="relative p-1 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors duration-200"
+              onClick={() => router.push(`/${pathname.split('/')[1]}/auth`)}
+              className="bg-blue-500 text-white px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-blue-600 transition-colors"
             >
-              <Headphones className="w-4 h-4 text-gray-600 dark:text-gray-400" />
+              登录
+            </button>
+            {/* 客服按钮 */}
+            <button 
+              onClick={openCustomerService}
+              className="p-2 rounded-full hover:bg-gray-100 transition-colors"
+            >
+              <Headphones className="h-5 w-5 text-gray-600" />
             </button>
           </div>
-        )}
+        )
+      };
+    }
+
+    if (pathname.includes('/wallet')) {
+      return {
+        title: 'Wallet',
+        showBack: true,
+        actions: (
+          <button 
+            onClick={openCustomerService}
+            className="p-2 rounded-full hover:bg-gray-100 transition-colors"
+          >
+            <Headphones className="h-5 w-5 text-gray-600" />
+          </button>
+        )
+      };
+    }
+
+    if (pathname.includes('/promotions')) {
+      return {
+        title: 'Promotions',
+        showBack: false,
+        actions: (
+          <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+            <Search className="h-5 w-5 text-gray-600" />
+          </button>
+        )
+      };
+    }
+
+    if (pathname.includes('/profile') || pathname.includes('/my') || pathname.includes('/account')) {
+      return {
+        title: 'My Account',
+        showBack: false,
+        actions: (
+          <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+            <Bell className="h-5 w-5 text-gray-600" />
+          </button>
+        )
+      };
+    }
+
+    if (pathname.includes('/casino')) {
+      return {
+        title: 'Casino',
+        showBack: false,
+        actions: (
+          <div className="flex items-center gap-1">
+            {/* 存款按钮 */}
+            <button 
+              onClick={() => router.push(`/${pathname.split('/')[1]}/wallet`)}
+              className="flex items-center gap-1 bg-gradient-to-r from-green-500 to-emerald-600 text-white px-3 py-1.5 rounded-full text-sm font-semibold hover:from-green-600 hover:to-emerald-700 transition-all duration-200 shadow-sm"
+            >
+              <Plus className="h-4 w-4" />
+              <span>存款</span>
+            </button>
+            {/* 客服按钮 */}
+            <button 
+              onClick={openCustomerService}
+              className="p-2 rounded-full hover:bg-gray-100 transition-colors"
+            >
+              <Headphones className="h-5 w-5 text-gray-600" />
+            </button>
+            {/* 搜索按钮 */}
+            <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+              <Search className="h-5 w-5 text-gray-600" />
+            </button>
+            {/* 用户按钮 */}
+            <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+              <User className="h-5 w-5 text-gray-600" />
+            </button>
+          </div>
+        )
+      };
+    }
+
+    if (pathname.includes('/sports')) {
+      return {
+        title: 'Sports',
+        showBack: false,
+        actions: (
+          <div className="flex items-center gap-1">
+            {/* 存款按钮 */}
+            <button 
+              onClick={() => router.push(`/${pathname.split('/')[1]}/wallet`)}
+              className="flex items-center gap-1 bg-gradient-to-r from-green-500 to-emerald-600 text-white px-3 py-1.5 rounded-full text-sm font-semibold hover:from-green-600 hover:to-emerald-700 transition-all duration-200 shadow-sm"
+            >
+              <Plus className="h-4 w-4" />
+              <span>存款</span>
+            </button>
+            {/* 客服按钮 */}
+            <button 
+              onClick={openCustomerService}
+              className="p-2 rounded-full hover:bg-gray-100 transition-colors"
+            >
+              <Headphones className="h-5 w-5 text-gray-600" />
+            </button>
+            {/* 搜索按钮 */}
+            <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+              <Search className="h-5 w-5 text-gray-600" />
+            </button>
+            {/* 用户按钮 */}
+            <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+              <User className="h-5 w-5 text-gray-600" />
+            </button>
+          </div>
+        )
+      };
+    }
+
+    // 默认首页
+    return {
+      title: 'KING.VIP',
+      showBack: false,
+      actions: isLoggedIn ? (
+        <div className="flex items-center gap-1">
+          {/* 存款按钮 */}
+          <button 
+            onClick={() => router.push(`/${pathname.split('/')[1]}/wallet`)}
+            className="flex items-center gap-1 bg-gradient-to-r from-green-500 to-emerald-600 text-white px-3 py-1.5 rounded-full text-sm font-semibold hover:from-green-600 hover:to-emerald-700 transition-all duration-200 shadow-sm"
+          >
+            <Plus className="h-4 w-4" />
+            <span>存款</span>
+          </button>
+          {/* 客服按钮 */}
+          <button 
+            onClick={openCustomerService}
+            className="p-2 rounded-full hover:bg-gray-100 transition-colors"
+          >
+            <Headphones className="h-5 w-5 text-gray-600" />
+          </button>
+          {/* 搜索按钮 */}
+          <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+            <Search className="h-5 w-5 text-gray-600" />
+          </button>
+          {/* 通知按钮 */}
+          <button className="p-2 rounded-full hover:bg-gray-100 transition-colors">
+            <Bell className="h-5 w-5 text-gray-600" />
+          </button>
+        </div>
+      ) : (
+        <div className="flex items-center gap-1">
+          {/* 未登录：注册按钮 */}
+          <button 
+            onClick={() => router.push(`/${pathname.split('/')[1]}/auth?mode=register`)}
+            className="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-4 py-1.5 rounded-full text-sm font-semibold hover:from-green-600 hover:to-emerald-700 transition-all duration-200"
+          >
+            注册
+          </button>
+          {/* 未登录：登录按钮 */}
+          <button 
+            onClick={() => router.push(`/${pathname.split('/')[1]}/auth`)}
+            className="bg-blue-500 text-white px-4 py-1.5 rounded-full text-sm font-semibold hover:bg-blue-600 transition-colors"
+          >
+            登录
+          </button>
+          {/* 客服按钮 */}
+          <button 
+            onClick={openCustomerService}
+            className="p-2 rounded-full hover:bg-gray-100 transition-colors"
+          >
+            <Headphones className="h-5 w-5 text-gray-600" />
+          </button>
+        </div>
+      )
+    };
+  };
+
+  const { title, showBack, actions } = getPageInfo();
+
+  return (
+    <header className="fixed top-0 left-0 w-full z-30 bg-white border-b border-gray-200 h-14 flex items-center">
+      <div className="max-w-[430px] mx-auto px-4 w-full flex items-center justify-between h-full">
+        {/* 左侧 - 返回按钮或标题 */}
+        <div className="flex items-center">
+          {showBack ? (
+            <button 
+              onClick={() => router.back()}
+              className="p-2 rounded-full hover:bg-gray-100 transition-colors mr-2"
+            >
+              <ArrowLeft className="h-5 w-5 text-gray-900" />
+            </button>
+          ) : null}
+          
+          {title && (
+            <h1 className="text-lg font-bold text-gray-900">{title}</h1>
+          )}
+        </div>
+
+        {/* 右侧 - 操作按钮 */}
+        <div className="flex items-center">
+          {actions}
+        </div>
       </div>
     </header>
-  )
+  );
 }

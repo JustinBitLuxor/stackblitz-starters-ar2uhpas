@@ -36,6 +36,9 @@ export interface VipStats {
   currentBalance: number;
   vipLevel: number;
   daysAsMember: number;
+  // 兼容旧接口
+  totalRewards?: number;
+  vipPoints?: number;
 }
 
 // Component Props Types

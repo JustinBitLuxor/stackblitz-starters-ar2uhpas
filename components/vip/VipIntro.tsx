@@ -64,7 +64,7 @@ const VipIntro: React.FC = () => {
       <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2">
         <button 
           onClick={handleJoinVip}
-          className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 flex items-center justify-center gap-2 shadow-lg hover:shadow-xl hover:scale-105 active:scale-95"
+          className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 flex items-center justify-center gap-2 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] hover:shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-xl hover:scale-105 active:scale-95"
         >
           <Crown className="w-4 h-4" />
           Join VIP Club

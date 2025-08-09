@@ -1,0 +1,105 @@
+{
+  "menu": {
+    "home": "Bahay",
+    "casino": "Casino",
+    "sports": "Palakasan",
+    "promotions": "Mga Promosyon",
+    "vip": "VIP",
+    "downloadApp": "I-download ang App",
+    "changeLanguage": "Palitan ang Wika",
+    "support": "Suporta sa Chat",
+    "loyalty": "Alamin ang Mga Benepisyo ng Loyalty"
+  },
+  "nav": {
+    "home": "Home",
+    "rewards": "Rewards",
+    "wallet": "Wallet",
+    "promotions": "Promo",
+    "profile": "Ako"
+  },
+  "footer": {
+    "responsible": "Responsableng Pagsusugal",
+    "copyright": "Lahat ng Karapatan ay Nakalaan.",
+    "licensed": "Lisensyado at kinokontrol ng PAGCOR | Para sa 21+ lamang | Maglaro nang responsable"
+  },
+  "auth": {
+    "login": "Mag-log in",
+    "register": "Sumali ngayon"
+  },
+  "misc": {
+    "hey": "Kamusta!",
+    "signUp": "Panahon na para mag-sign up!",
+    "chooseLanguage": "Pumili ng wika"
+  },
+  "rewards": {
+    "title": "Kabuuang Napanalunang Gantimpala",
+    "totalEarnings": "Kabuuang Kita",
+    "withdraw": "Mag-withdraw",
+    "tabs": {
+      "daily": "Araw-araw",
+      "weekly": "Lingguhan",
+      "event": "Kaganapan"
+    },
+    "claimAll": "Kunin Lahat",
+    "cashback": "Cashback",
+    "cashbackInfo": "Ang cashback ay nakabatay sa inyong VIP level",
+    "today": "Ngayon",
+    "thisWeek": "Ngayong linggo",
+    "referTitle": "Mag-imbita at Kumita",
+    "referDesc": "Kumita ng ₱500 para sa bawat kaibigan na sumali at mag-deposit!",
+    "inviteNow": "Mag-imbita Ngayon",
+    "copyLink": "Kopyahin",
+    "yourCode": "Inyong Referral Code",
+    "invited": "Naimbitahan",
+    "earned": "Nakuha",
+    "noMissions": "Walang available na misyon",
+    "eventEnds": "Matatapos sa",
+    "retry": "Subukang muli",
+    "inProgress": "ISINASAGAWA",
+    "start": "SIMULAN",
+    "claim": "KUNIN",
+    "completed": "TAPOS NA",
+    "rules": {
+      "title": "Mga Patakaran ng Gantimpala",
+      "general": {
+        "title": "Mga Pangkalahatang Patakaran",
+        "rule1": "Kumpletuhin ang mga araw-araw na misyon para makakuha ng gantimpala",
+        "rule2": "Ang mga lingguhang misyon ay nare-reset tuwing Lunes",
+        "rule3": "Ang mga event missions ay may limitadong oras",
+        "rule4": "Ang mga gantimpala ay dapat kunin sa loob ng 7 araw"
+      },
+      "cashback": {
+        "title": "Cashback Program",
+        "rule1": "Ang cashback ay nakabatay sa inyong VIP level",
+        "rule2": "May minimum na bet amount para sa cashback eligibility",
+        "rule3": "Ang cashback ay awtomatikong nai-credit tuwing 24 oras"
+      },
+      "referral": {
+        "title": "Referral Program",
+        "rule1": "Mag-imbita ng mga kaibigan gamit ang inyong unique referral code",
+        "rule2": "Kumita ng bonus kapag nag-deposit ang mga naimbitahang kaibigan",
+        "rule3": "Walang limitasyon sa bilang ng mga referrals"
+      },
+      "terms": {
+        "title": "Mga Tuntunin at Kondisyon",
+        "rule1": "Lahat ng gantimpala ay subject sa verification",
+        "rule2": "Ang KING.VIP ay may karapatang baguhin ang rewards program",
+        "rule3": "Ang pag-abuse sa rewards system ay maaaring magresulta sa suspension ng account"
+      }
+    }
+  },
+  "promotions": {
+    "title": "Mga Promosyon"
+  },
+  "wallet": {
+    "title": "Pitaka"
+  },
+  "profile": {
+    "title": "Aking Account"
+  },
+  "common": {
+    "close": "Isara",
+    "copied": "Nakopya na!"
+  }
+}
+

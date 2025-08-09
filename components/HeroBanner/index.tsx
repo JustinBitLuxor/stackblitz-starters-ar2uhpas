@@ -44,7 +44,7 @@ export default function HeroBanner() {
               />
               {/* 黑色渐变蒙层 */}
               <div className="absolute bottom-0 left-0 w-full h-16 bg-gradient-to-t from-black/70 to-transparent rounded-b-xl" />
-              <div className="absolute bottom-3 left-5 text-white drop-shadow-lg">
+              <div className="absolute bottom-3 left-5 text-white drop-shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]">
                 <div className="text-lg font-bold">{b.title}</div>
                 <div className="text-xs">{b.subtitle}</div>
               </div>

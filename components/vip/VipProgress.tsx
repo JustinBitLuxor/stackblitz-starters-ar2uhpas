@@ -7,14 +7,23 @@ import { VipProgressProps } from '@/types/vip';
 import { Trophy, TrendingUp } from 'lucide-react';
 import { useThemeStore } from '@/lib/themeStore';
 import { getThemeTextColor, getThemeBgStyle } from '@/utils/themeColors';
+import { useVip } from '@/hooks/useVip';
 
-const VipProgress: React.FC<VipProgressProps> = ({
-  currentLevel,
-  nextLevel,
-  currentAmount,
-  requiredAmount,
+const VipProgress: React.FC<Partial<VipProgressProps>> = ({
+  currentLevel: propCurrentLevel,
+  nextLevel: propNextLevel,
+  currentAmount: propCurrentAmount,
+  requiredAmount: propRequiredAmount,
   className,
 }) => {
+  // 从 VIP store 获取数据作为默认值
+  const { user, stats } = useVip();
+  
+  // 使用 props 或从 store 获取的数据
+  const currentLevel = propCurrentLevel || (user ? `VIP ${user.currentLevel}` : 'VIP 0');
+  const nextLevel = propNextLevel || (user && user.currentLevel < 10 ? `VIP ${user.currentLevel + 1}` : null);
+  const currentAmount = propCurrentAmount ?? (user?.currentAmount || 0);
+  const requiredAmount = propRequiredAmount ?? (user?.requiredAmount || 1000);
   const { theme } = useThemeStore();
   // 计算进度百分比
   const percent = Math.min((currentAmount / requiredAmount) * 100, 100);
@@ -22,7 +31,7 @@ const VipProgress: React.FC<VipProgressProps> = ({
   // 验证输入数据
   if (currentAmount < 0 || requiredAmount <= 0) {
     return (
-      <div className={`bg-white rounded-xl p-4 shadow-sm border border-gray-100 ${className || ''}`}>
+      <div className={`bg-white rounded-xl p-4 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm border border-gray-100 ${className || ''}`}>
         <div className="text-sm text-red-500 flex items-center gap-2">
           <TrendingUp className="w-4 h-4" />
           Invalid progress data
@@ -32,7 +41,7 @@ const VipProgress: React.FC<VipProgressProps> = ({
   }
 
   return (
-    <div className={`bg-white rounded-xl p-4 shadow-sm border border-gray-100 ${className || ''}`}>
+    <div className={`bg-white rounded-xl p-4 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm border border-gray-100 ${className || ''}`}>
       {/* Header */}
       <div className="flex items-center justify-between mb-4">
         <div className="flex items-center gap-2">

@@ -12,27 +12,28 @@ export default function LayoutWithNav({ children }: { children: React.ReactNode 
   const pathname = usePathname();
   const { showDownloadBanner, setShowDownloadBanner } = useDownloadBanner();
   
-  const isAuth = pathname.startsWith("/auth");
+  const isAuth = pathname.includes("/auth");
   const isBrowseMenu = pathname.startsWith("/browse-menu");
   const isPromotions = pathname.startsWith("/promotions");
   const isPromotionDetail = /^\/promotions\/.+/.test(pathname);
-  const isGameDetail = /^\/game\/.+/.test(pathname);
+  const isGameDetail = /^\/game/.test(pathname);
   const isSports = pathname.startsWith("/sports");
   const isCasino = pathname.startsWith("/casino");
-  const isVipClub = pathname.startsWith("/vip-club");
-  const isBetsHistory = pathname.startsWith("/bets-history");
+  const isVipClub = pathname.includes("/vip-club");
+  const isBetsHistory = pathname.includes("/bets-history");
   const isTransactions = pathname.startsWith("/transactions");
-  const isDownloadApp = pathname.startsWith("/download-app");
+  const isDownloadApp = pathname.includes("/download-app");
   const isProfileEdit = pathname.startsWith("/profile-edit");
+  const isLeaderboard = pathname.startsWith("/leaderboard");
   
   // 全屏覆盖页面：不显示任何全局导航组件
-  const isFullScreenPage = isGameDetail || isPromotionDetail || isVipClub || isBetsHistory || isTransactions || isDownloadApp || isProfileEdit;
+  const isFullScreenPage = isGameDetail || isPromotionDetail || isVipClub || isBetsHistory || isTransactions || isDownloadApp || isProfileEdit || isLeaderboard;
   
   // 在特定页面不显示下载横幅
   const hideDownloadBanner = isAuth || isDownloadApp || isProfileEdit;
   
   return (
-    <div className={isFullScreenPage ? "h-screen flex flex-col" : "min-h-screen flex flex-col bg-gray-50"}>
+    <div className={isFullScreenPage ? "h-screen flex flex-col" : "min-h-screen flex flex-col"}>
       {/* 全屏覆盖页面不渲染 Header */}
       {isFullScreenPage ? null : (!isAuth && <Header />)}
       <main className={isFullScreenPage ? "flex-1" : "flex-1 overflow-y-auto"}>{children}</main>

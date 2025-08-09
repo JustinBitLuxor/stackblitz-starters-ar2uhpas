@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { X, Download, Gift, Smartphone } from 'lucide-react';
 import { useTheme } from '@/theme/ThemeProvider';
+import { useLocale } from 'next-intl';
 import Image from 'next/image';
 import clsx from 'clsx';
 
@@ -14,6 +15,7 @@ interface DownloadFloatingBannerProps {
 
 export default function DownloadFloatingBanner({ isVisible, onClose }: DownloadFloatingBannerProps) {
   const router = useRouter();
+  const locale = useLocale();
   const { colorMode } = useTheme();
   const [isPWAInstallable, setIsPWAInstallable] = useState(false);
   const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
@@ -61,7 +63,7 @@ export default function DownloadFloatingBanner({ isVisible, onClose }: DownloadF
   };
 
   const handleDownloadPage = () => {
-    router.push('/download-app');
+    router.push(`/${locale}/download-app`);
     onClose();
   };
 
@@ -70,7 +72,7 @@ export default function DownloadFloatingBanner({ isVisible, onClose }: DownloadF
   return (
     <div className="fixed bottom-20 left-4 right-4 z-40 animate-slide-up">
       <div className={clsx(
-        "rounded-2xl shadow-2xl border overflow-hidden",
+        "rounded-2xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-2xl border overflow-hidden",
         colorMode === "dark" 
           ? "bg-gray-800 border-gray-700" 
           : "bg-white border-gray-200"

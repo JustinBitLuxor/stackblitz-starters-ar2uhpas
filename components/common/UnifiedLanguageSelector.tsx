@@ -57,12 +57,12 @@ export function UnifiedLanguageSelector({
       />
       
       {/* 底部弹窗 */}
-      <div className={`relative w-full max-w-[430px] bg-white dark:bg-gray-900 rounded-t-3xl shadow-2xl transition-all duration-300 ${
+      <div className={`relative w-full max-w-[430px] bg-white dark:bg-gray-900 rounded-t-3xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-2xl transition-all duration-300 ${
         isVisible ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'
       }`}>
         {/* 顶部拖拽指示器 */}
         <div className="flex justify-center pt-4 pb-2">
-          <div className="w-12 h-1 bg-gray-300 dark:bg-gray-600 rounded-full" />
+          <div className="w-12 h-2.5 bg-gray-300 dark:bg-gray-600 rounded-full" />
         </div>
         
         {/* 标题栏 */}
@@ -88,7 +88,7 @@ export function UnifiedLanguageSelector({
                   key={lang.code}
                   className={`w-full flex items-center justify-between p-4 rounded-xl transition-all duration-200 ${
                     isSelected 
-                      ? 'shadow-md border-2' 
+                      ? 'shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] border-2' 
                       : 'bg-gray-50 dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700 border-2 border-transparent'
                   }`}
                   style={{
@@ -134,7 +134,7 @@ export function LanguageTrigger({
   
   return (
     <button
-      className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-gray-200 bg-white text-gray-700 text-sm font-medium shadow-sm hover:bg-gray-50 transition-colors"
+      className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-gray-200 bg-white text-gray-700 text-sm font-medium shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm hover:bg-gray-50 transition-colors"
       onClick={onClick}
     >
       <Globe className="w-4 h-4" />

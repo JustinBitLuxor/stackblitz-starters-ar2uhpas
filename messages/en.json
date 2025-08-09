@@ -1,0 +1,105 @@
+{
+  "menu": {
+    "home": "Home",
+    "casino": "Casino", 
+    "sports": "Sports",
+    "promotions": "Promotions",
+    "vip": "VIP",
+    "downloadApp": "Download App",
+    "changeLanguage": "Change Language",
+    "support": "Support Chat",
+    "loyalty": "Discover Loyalty Benefits"
+  },
+  "nav": {
+    "home": "Home",
+    "rewards": "Rewards",
+    "wallet": "Wallet",
+    "promotions": "Promo",
+    "profile": "My"
+  },
+  "footer": {
+    "responsible": "Responsible Gaming",
+    "copyright": "All Rights Reserved.",
+    "licensed": "Licensed and regulated by PAGCOR | For 21+ only | Play responsibly"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Join now"
+  },
+  "misc": {
+    "hey": "Hey there!",
+    "signUp": "It's time to sign up!",
+    "chooseLanguage": "Choose language"
+  },
+  "rewards": {
+    "title": "Total Rewards Earned",
+    "totalEarnings": "Total Earnings",
+    "withdraw": "Withdraw",
+    "tabs": {
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "event": "Event"
+    },
+    "claimAll": "Claim All",
+    "cashback": "Cashback",
+    "cashbackInfo": "Cashback calculated based on your VIP level",
+    "today": "Today",
+    "thisWeek": "This week",
+    "referTitle": "Refer & Earn",
+    "referDesc": "Earn ₱500 for each friend who joins and makes their first deposit!",
+    "inviteNow": "Invite Now",
+    "copyLink": "Copy",
+    "yourCode": "Your Referral Code",
+    "invited": "Invited",
+    "earned": "Earned",
+    "noMissions": "No missions available",
+    "eventEnds": "Ends in",
+    "retry": "Retry",
+    "inProgress": "IN PROGRESS",
+    "start": "START",
+    "claim": "CLAIM",
+    "completed": "COMPLETED",
+    "rules": {
+      "title": "Rewards Rules",
+      "general": {
+        "title": "General Rules",
+        "rule1": "Complete daily missions to earn rewards",
+        "rule2": "Weekly missions reset every Monday",
+        "rule3": "Event missions are time-limited",
+        "rule4": "Rewards must be claimed within 7 days"
+      },
+      "cashback": {
+        "title": "Cashback Program",
+        "rule1": "Cashback is calculated based on your VIP level",
+        "rule2": "Minimum bet amount required for cashback eligibility",
+        "rule3": "Cashback is credited automatically every 24 hours"
+      },
+      "referral": {
+        "title": "Referral Program",
+        "rule1": "Invite friends using your unique referral code",
+        "rule2": "Earn bonus when referred friends make their first deposit",
+        "rule3": "No limit on the number of referrals"
+      },
+      "terms": {
+        "title": "Terms & Conditions",
+        "rule1": "All rewards are subject to verification",
+        "rule2": "KING.VIP reserves the right to modify rewards program",
+        "rule3": "Abuse of the rewards system may result in account suspension"
+      }
+    }
+  },
+  "promotions": {
+    "title": "Promotions"
+  },
+  "wallet": {
+    "title": "Wallet"
+  },
+  "profile": {
+    "title": "My Account"
+  },
+  "common": {
+    "close": "Close",
+    "copied": "Copied!"
+  }
+}
+

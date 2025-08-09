@@ -34,7 +34,7 @@ export function PagcorComplianceModal({ isOpen, onAccept, onDecline }: PagcorCom
 
   return (
     <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/80 animate-fadeIn">
-      <div className={`w-full max-w-[430px] mx-4 bg-white rounded-2xl shadow-2xl overflow-hidden transition-all duration-300 ${
+      <div className={`w-full max-w-[430px] mx-4 bg-white rounded-2xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-2xl overflow-hidden transition-all duration-300 ${
         isVisible ? 'scale-100 opacity-100' : 'scale-95 opacity-0'
       }`}>
         {/* Header */}
@@ -60,35 +60,35 @@ export function PagcorComplianceModal({ isOpen, onAccept, onDecline }: PagcorCom
           {/* Restricted List */}
           <div className="space-y-1">
             <div className="flex items-start gap-2">
-              <div className="w-1.5 h-1.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
+              <div className="w-1.5 h-2.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
               <p className="text-xs text-gray-700 leading-relaxed">
                 Government Official or employee connected directly with the operation of the Government or any of its agencies.
               </p>
             </div>
             
             <div className="flex items-start gap-2">
-              <div className="w-1.5 h-1.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
+              <div className="w-1.5 h-2.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
               <p className="text-xs text-gray-700 leading-relaxed">
                 Members of the Armed Forces of the Philippines, including the Army, Navy, Air Force, or the Philippine National Police.
               </p>
             </div>
             
             <div className="flex items-start gap-2">
-              <div className="w-1.5 h-1.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
+              <div className="w-1.5 h-2.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
               <p className="text-xs text-gray-700 leading-relaxed">
                 Persons under 21 years of age.
               </p>
             </div>
             
             <div className="flex items-start gap-2">
-              <div className="w-1.5 h-1.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
+              <div className="w-1.5 h-2.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
               <p className="text-xs text-gray-700 leading-relaxed">
                 Persons included in the PAGCOR's National Database of Restricted Persons (NDRP).
               </p>
             </div>
             
             <div className="flex items-start gap-2">
-              <div className="w-1.5 h-1.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
+              <div className="w-1.5 h-2.5 bg-red-500 rounded-full mt-1.5 flex-shrink-0"></div>
               <p className="text-xs text-gray-700 leading-relaxed">
                 Gaming Employment License (GEL) holder.
               </p>

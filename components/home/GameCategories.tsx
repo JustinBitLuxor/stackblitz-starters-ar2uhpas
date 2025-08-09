@@ -6,6 +6,7 @@ import { useRouter, usePathname } from 'next/navigation';
 import { useCategoryStore } from '@/stores/categoryStore';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useTheme } from '@/theme/ThemeProvider';
+import { useLocale } from 'next-intl';
 
 interface GameCategoriesProps {
   currentCategory?: string;
@@ -35,6 +36,7 @@ const categories = [
 const GameCategories: React.FC<GameCategoriesProps> = ({ currentCategory = 'All' }) => {
   const router = useRouter();
   const pathname = usePathname();
+  const locale = useLocale();
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const categoryRefs = useRef<{ [key: string]: HTMLButtonElement | null }>({});
   const scrollTimeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -86,17 +88,25 @@ const GameCategories: React.FC<GameCategoriesProps> = ({ currentCategory = 'All'
   const handleCategoryClick = (categoryName: string) => {
     if (categoryName === currentCategory) return;
     setActiveCategory(categoryName);
-    if (pathname !== '/casino') {
-      router.push(`/casino?category=${categoryName}`);
+    if (!pathname.endsWith('/casino')) {
+      // 保存当前页面信息用于返回时恢复滚动位置
+      const currentUrl = window.location.href;
+      const currentScrollPosition = window.scrollY;
+      
+      // 保存返回URL和滚动位置到sessionStorage
+      sessionStorage.setItem('casinoReturnUrl', currentUrl);
+      sessionStorage.setItem('casinoScrollPosition', currentScrollPosition.toString());
+      
+      router.push(`/${locale}/casino?category=${categoryName}`);
     } else {
-      router.replace(`/casino?category=${categoryName}`);
+      router.replace(`/${locale}/casino?category=${categoryName}`);
       setTimeout(() => debouncedScrollToCategory(categoryName), 150);
     }
   };
 
   return (
     <div className="relative z-10 -mt-6 px-4">
-      <div className="backdrop-blur-md bg-white/70 border border-white/30 rounded-2xl px-3 py-3 shadow-sm relative">
+      <div className="backdrop-blur-md bg-white/70 border border-white/30 rounded-2xl px-3 py-3 shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm relative">
         <div
           ref={scrollContainerRef}
           className="flex items-center gap-3 overflow-x-auto scrollbar-hide px-1 scroll-smooth"
@@ -116,7 +126,7 @@ const GameCategories: React.FC<GameCategoriesProps> = ({ currentCategory = 'All'
                 }}
               >
                 <div
-                  className={`rounded-full flex items-center justify-center shadow-md transition-all duration-200 overflow-hidden
+                  className={`rounded-full flex items-center justify-center shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)] transition-all duration-200 overflow-hidden
                     ${isActive ? 'ring-2 ring-purple-500 scale-105' : ''}`}
                   style={{
                     width: 'clamp(38px, calc((min(100vw, 430px) - 80px) / 4.8 * 0.8), 54px)',

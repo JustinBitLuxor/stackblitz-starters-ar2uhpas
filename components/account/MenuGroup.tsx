@@ -15,7 +15,7 @@ export interface MenuItem {
 
 export function MenuGroup({ items }: { items: MenuItem[] }) {
   return (
-    <div className="bg-[#F4F4F4] dark:bg-gray-800 rounded-xl shadow-sm overflow-hidden">
+    <div className="bg-[#F4F4F4] dark:bg-gray-800 rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm overflow-hidden">
       {items.map((item, index) => {
         const Icon = item.icon;
         return (

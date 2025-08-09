@@ -323,7 +323,7 @@ const VipTierCard: React.FC<VipTierCardProps> = ({ tier, isActive }) => {
   const benefits = getTierBenefits(tier.tier_name);
 
   return (
-    <div className={`bg-white rounded-xl shadow-sm border-2 transition-all duration-300 ${
+    <div className={`card border-2 transition-all duration-300 ${
       isActive 
         ? 'opacity-100' 
         : 'border-gray-200 opacity-60'
@@ -358,9 +358,9 @@ const VipTierCard: React.FC<VipTierCardProps> = ({ tier, isActive }) => {
             </div>
             
             {/* 无实际进度条 - 从头像对齐位置开始 */}
-            <div className="w-full bg-gray-200 rounded-full h-1">
+            <div className="w-full bg-gray-200 rounded-full h-2.5">
               <div 
-                className="h-1 rounded-full"
+                className="h-2.5 rounded-full"
                 style={{ 
                   ...getThemeGradientStyle(theme),
                   width: '0%' 
@@ -389,7 +389,7 @@ const VipTierInfo: React.FC<VipTierInfoProps> = ({ tier }) => {
   const isLoggedIn = false;
 
   return (
-    <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-3">
+    <div className="bg-white rounded-xl shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm border border-gray-100 p-3">
       <h3 className="font-semibold text-gray-900 mb-3 text-base">{tier.tier_name} Tier Info</h3>
       
       {/* Tab导航 */}
@@ -398,7 +398,7 @@ const VipTierInfo: React.FC<VipTierInfoProps> = ({ tier }) => {
           onClick={() => setActiveTab('overview')}
           className={`flex-1 py-2 px-3 rounded-md text-sm font-medium transition-colors ${
             activeTab === 'overview'
-              ? 'bg-white shadow-sm'
+              ? 'bg-white shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm'
               : 'text-gray-600 hover:text-gray-900'
           }`}
           style={activeTab === 'overview' ? { color: getThemePrimaryColor(theme) } : {}}
@@ -409,7 +409,7 @@ const VipTierInfo: React.FC<VipTierInfoProps> = ({ tier }) => {
           onClick={() => setActiveTab('levels')}
           className={`flex-1 py-2 px-3 rounded-md text-sm font-medium transition-colors ${
             activeTab === 'levels'
-              ? 'bg-white shadow-sm'
+              ? 'bg-white shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]-sm'
               : 'text-gray-600 hover:text-gray-900'
           }`}
           style={activeTab === 'levels' ? { color: getThemePrimaryColor(theme) } : {}}
@@ -456,7 +456,7 @@ const VipTierInfo: React.FC<VipTierInfoProps> = ({ tier }) => {
                 <div className="grid grid-cols-1 gap-2">
                   {privileges.unlocked.slice(0, 6).map((privilege, index) => (
                     <div key={index} className="bg-gray-50 rounded-lg p-2 flex items-center gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ backgroundColor: getThemePrimaryColor(theme) }}></div>
+                      <div className="w-1.5 h-2.5 rounded-full flex-shrink-0" style={{ backgroundColor: getThemePrimaryColor(theme) }}></div>
                       <span className="text-sm text-gray-700">{privilege}</span>
                     </div>
                   ))}
@@ -479,7 +479,7 @@ const VipTierInfo: React.FC<VipTierInfoProps> = ({ tier }) => {
                 <div className="grid grid-cols-1 gap-2">
                   {privileges.locked.slice(0, 4).map((privilege, index) => (
                     <div key={index} className="bg-gray-50 rounded-lg p-2 flex items-center gap-2">
-                      <div className="w-1.5 h-1.5 bg-gray-400 rounded-full flex-shrink-0"></div>
+                      <div className="w-1.5 h-2.5 bg-gray-400 rounded-full flex-shrink-0"></div>
                       <span className="text-sm text-gray-500">{privilege}</span>
                     </div>
                   ))}

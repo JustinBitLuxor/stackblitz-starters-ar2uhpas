@@ -16,7 +16,7 @@ export default function VipBanner() {
         <p className="text-[13px] opacity-80 mb-3">Cashback, mystery chests and more perks.</p>
         <Link
           href="/register"
-          className="px-6 py-2 rounded-full bg-gradient-to-r from-[#FFA726] to-[#FF5722] font-semibold text-sm shadow-lg"
+          className="px-6 py-2 rounded-full bg-gradient-to-r from-[#FFA726] to-[#FF5722] font-semibold text-sm shadow-[0_18px_42px_-16px_rgba(0,0,0,.65)]"
         >
           Join Now
         </Link>
